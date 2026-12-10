@@ -1,0 +1,473 @@
+id: catedral
+title: CATEDRAL
+subtitle: ZONA DA
+cover_image: catedral_cover.jpg
+thecrag_url: https://www.thecrag.com/en/climbing/brazil/area/14373559839
+thecrag_label: "TheCrag: Catedral"
+intro_columns:
+  left: >-
+    Zona desenvolvida recentemente, iniciada no complexo dos ``blocões da
+    Catedral'', no setor da Bat Caverna. com as primeiras vias abertas
+    durante a passagem de Will por Cuó no começo de 2026, Bat Chaminé,
+    Coringa e Robin. Esse complexo teve rápido desenvolvimento durante o
+    evento CuóRockTrip em Abril de 2026, com a maioria das vias dos setores
+    da Bat Caverna, Corretor de pedra e Mansão Wayne foram conquistadas
+    durante o evento.
+  right: >-
+    Em Agosto, mais dois setores de escalada foram desenvolvidos na zona da
+    Catedral. O setor das pinturas Rupestres teve inicio com a via `La
+    Dura', sem repetição, e posterior expansão margeando a rocha do
+    complexo. Logo em seguida, em excursão com objetivo de conquistar a
+    parede da Catedral, foi descoberto o setor do Vale Perdido, com acesso
+    margeando a coluna direita da Catedral.
+clearpage_after_intro: true
+
+sectors:
+  - id: bat-caverna
+    name: Bat Caverna
+    accent_color: guide_cyan
+    thecrag_id: null
+    intro_text: >-
+      Setor com a maior concentração de vias de 4os e 5os. Acesso ao setor
+      se dá pelo portal do inferno à esquerda das pinturas Rupestres. Após
+      passar pelo portal continua-se por margear o complexo de blocos até
+      chegar no Corredor de Pedra. Seguindo mais um pouco chega à via Doce
+      Ilusão, a mais à direita do setor.
+    routes:
+      - id: ca-bat-chamine
+        name: Bat Chaminé
+        grade: IVsup
+        length: 10m
+        protection: "3+2"
+        first_ascent: Will
+        stars: 0
+        obs: null
+        thecrag_id: null
+      - id: ca-coringa
+        name: Coringa
+        grade: V
+        length: "#m"
+        protection: "6+2"
+        first_ascent: Will
+        stars: 0
+        obs: null
+        thecrag_id: null
+      - id: ca-robin
+        name: Robin
+        grade: V
+        length: "#m"
+        protection: "4+2"
+        first_ascent: Will
+        stars: 0
+        obs: null
+        thecrag_id: null
+      - id: ca-pinguim
+        name: Pinguim
+        grade: Vsup
+        length: "#m"
+        protection: "?+2"
+        first_ascent: Denn Malloy, Rytsa
+        stars: 0
+        obs: Mesma parada da Robin
+        thecrag_id: null
+      - id: ca-charada
+        name: Charada
+        grade: Vsup
+        length: "#m"
+        protection: "6+2"
+        first_ascent: Vini, Victor, Will
+        stars: 0
+        obs: null
+        thecrag_id: null
+      - id: ca-batmovel
+        name: BatMóvel
+        grade: IVsup
+        length: "#m"
+        protection: "?+2"
+        first_ascent: Vini, Victor, Will
+        stars: 0
+        obs: Fenda
+        thecrag_id: null
+      - id: ca-hera-venenosa
+        name: Hera Venenosa
+        grade: V
+        length: "#m"
+        protection: "4+2"
+        first_ascent: Tomazini, Izaú, Karla
+        stars: 0
+        obs: null
+        thecrag_id: null
+      - id: ca-madame-duarte
+        name: Madame Duarte
+        grade: IV
+        length: "#m"
+        protection: "?+2"
+        first_ascent: Joel, Ingrid
+        stars: 0
+        obs: null
+        thecrag_id: null
+      - id: ca-madame-brito
+        name: Madame Brito
+        grade: IV
+        length: "#m"
+        protection: "?+2"
+        first_ascent: Jonas, Delrock
+        stars: 0
+        obs: null
+        thecrag_id: null
+      - id: ca-doce-ilusao
+        name: Doce Ilusão
+        grade: IVsup
+        length: "#m"
+        protection: "?+2"
+        first_ascent: Jonas, Delrock
+        stars: 0
+        obs: null
+        thecrag_id: null
+      - id: ca-gotham-city
+        name: Gotham City
+        grade: VIIa
+        length: "#m"
+        protection: "7+2"
+        first_ascent: Izaú, Will
+        stars: 0
+        obs: null
+        thecrag_id: null
+      - id: ca-rapadura-quebra-pedra
+        name: Rapadura-Quebra-Pedra
+        grade: Vsup
+        length: "#m"
+        protection: "9+2"
+        first_ascent: Brito, Paulo, Geraldo
+        stars: 0
+        obs: null
+        thecrag_id: null
+      - id: ca-canto-do-acaua
+        name: Canto do Acauã
+        grade: IV
+        length: 30m
+        protection: "3+2"
+        first_ascent: Brito, Paulo jr
+        stars: 0
+        obs: Mista
+        thecrag_id: null
+    media:
+      - layout: full_width
+        image: catedral_topo_batcaverna.jpg
+        caption: Bat Caverna, vista do Norte.
+      - layout: full_width
+        image: catedral_topo_batcaverna_direita.jpg
+        caption: Parede direita da Bat Caverna.
+    clearpage_after: true
+
+  - id: face-leste-blocoes-da-catedral
+    name: Face Leste - Blocões da Catedral
+    accent_color: guide_green
+    thecrag_id: null
+    intro_text: >-
+      Parede Leste, acesso margeando a bat caverna pela esquerda, ou
+      contornando por cima após o setor do Rupestre e Mansão Wayne. Setor
+      ainda sem vias. Parede positiva com fendas. Permite acesso ao topo da
+      Mansão Wayne e BatCaverna.
+    route_image_right:
+      image: catedral_cover_batcaverna.jpg
+      caption: Face Leste - Blocões da Catedral
+    routes: []
+    clearpage_after: true
+
+  - id: corredor-das-pedras
+    name: Corredor das Pedras
+    accent_color: guide_green
+    thecrag_id: null
+    intro_text: |-
+      Setor característico de um corredor com pedregulhos enormes ao longo de sua extensão. Necessário fazer uma escalaminhada para acessar as vias `A Falta' e `Serenidade', bem como a um mirante no topo com vista panorâmica.
+
+      Está direcionado ao norte e sem cobertura de árvore, fica no sol durante o inverno. Ainda assim, a parede esquerda (Corredor das 11) permanece na sombra no inicio da manhã, e a parede da direita está na sombra à tarde.
+    routes:
+      - id: ca-corredor-das-11
+        name: Corredor das 11
+        grade: VI
+        length: "#m"
+        protection: "9+2"
+        first_ascent: Brito, Nayana
+        stars: 0
+        obs: null
+        thecrag_id: null
+      - id: ca-a-flauta
+        name: A Flauta
+        grade: V
+        length: "#m"
+        protection: "0+2"
+        first_ascent: Karla, Izaú
+        stars: 0
+        obs: Móvel
+        thecrag_id: null
+      - id: ca-serenidade
+        name: Serenidade
+        grade: V
+        length: "#m"
+        protection: "0+2"
+        first_ascent: Karla, Izaú
+        stars: 0
+        obs: Móvel
+        thecrag_id: null
+      - id: ca-cuo-e-foda
+        name: Cuó é foda
+        grade: IVsup
+        length: "20m?"
+        protection: "0+2"
+        first_ascent: Aneke, Brito
+        stars: 0
+        obs: 'Móvel \#.3 ao \#3'
+        thecrag_id: null
+    media:
+      - layout: overlay
+        image: catedral_map_complexo.jpg
+        caption: >-
+          Vista de cima do complexo dos Blocões da Catedral. Setas indicam
+          o Norte. Legenda: CP-Corredor de Pedra, R-Rupestres, MW-Mansão
+          Wayne, L-Leste, BC-Bat Caverna.
+
+  - id: mansao-wayne
+    name: Mansão Wayne
+    accent_color: guide_yellow
+    thecrag_id: null
+    intro_text: >-
+      Setor de acesso principal por dentro da Bat Caverna---o ``primeiro
+      andar''. Essa passagem é por dentro da caverna. Acesso alternativo
+      mais plano contornando após o setor Rupestres.
+    routes:
+      - id: ca-bruce-wayne
+        name: Bruce Wayne
+        grade: Proj
+        length: "#m"
+        protection: "?+2"
+        first_ascent: Pedro Caminha, Marcel Abdon
+        stars: 0
+        obs: "8?"
+        thecrag_id: null
+      - id: ca-alfred-o-mordomo
+        name: Alfred, o mordomo
+        grade: Proj
+        length: "#m"
+        protection: "6+2"
+        first_ascent: Will, João
+        stars: 0
+        obs: null
+        thecrag_id: null
+      - id: ca-comissario-gordon
+        name: Comissário Gordon
+        grade: VIIa
+        length: 8m
+        protection: "4+2"
+        first_ascent: Will, João
+        stars: 0
+        obs: 'Crux de V0/V1 na saída. Via negativa com diversos agarrões para mão e calcanhar. \\ \CGObs início na altura da primeira costura.'
+        thecrag_id: null
+      - id: ca-gota-serena
+        name: Gota Serena
+        grade: VIIIa
+        length: "#m"
+        protection: "?+2"
+        first_ascent: Josias, Denn Malloy, Buda
+        stars: 0
+        obs: Crux de V3 no negativo final.
+        thecrag_id: null
+    media:
+      - layout: overlay
+        image: catedral_topo_mansao_gordon.jpg
+        caption: "Mansão Wayne, via `Comissário Gordon'"
+      - layout: overlay
+        image: catedral_topo_mansao_gota.jpg
+        caption: "Mansão Wayne, via `Gota Serena'"
+
+  - id: rupestres
+    name: Rupestres
+    accent_color: guide_orange
+    thecrag_id: null
+    intro_columns:
+      left: |-
+        Setor com pinturas rupestres. Deu início em Agosto de 2026, com as vias `La Dura no Cuó' e `Aperta com Carinho' em uma visita de Aneke por Cuó.
+
+        Setor está na sombra durante toda a manhã, e possui base plana e com sombra de árvores e blocos possibilitando a escalada à tarde na sombra em algumas vias.
+      right: >-
+        O setor se conecta por trás do bloco da Mansão Wayne, cujo acesso é
+        o mesmo que o topo das vias `Fura Olho' e `Equalização Perfeita'.
+    media_before_routes:
+      - layout: overlay
+        image: catedral_topo_rupestre_aperta.jpg
+        caption: "Setor Rupestre, via `Aperta com carinho'."
+    routes:
+      - id: ca-lado-b-lado-a
+        name: Lado B Lado A
+        grade: "VII?"
+        length: 18m
+        protection: "5+2"
+        first_ascent: Geraldo Filho e Yam Lima
+        stars: 0
+        obs: 'Mista. \textbf{Lado B:} Inicio tecnico, toda fixa, opção de descida pelo bloco. \textbf{Lado A:} segue em móvel. Jogo completo 0.1 a 4.'
+        thecrag_id: null
+      - id: ca-la-dura-no-cuo
+        name: La Dura no Cuó
+        grade: "VIII?"
+        length: "25m?"
+        protection: "8+2"
+        first_ascent: Aneke, Brito
+        stars: 0
+        obs: "8b/c?"
+        thecrag_id: null
+      - id: ca-negativosa
+        name: Negativosa
+        grade: VIIb
+        length: 12m
+        protection: "5+2"
+        first_ascent: Aneke, Brito
+        stars: 0
+        obs: Um lance levemente negativo técnico com regletes. Requer bom posicionamento de corpo. Segue em agarras generosas até o final.
+        thecrag_id: null
+      - id: ca-aperta-com-carinho
+        name: Aperta com Carinho
+        grade: Vsup
+        length: 12m
+        protection: "4+2"
+        first_ascent: Aneke, Brito
+        stars: 0
+        obs: Atenção na segunda costurada. Segue com varias agarras e muitas opções de descanso.
+        thecrag_id: null
+      - id: ca-caminho-rupestre
+        name: Caminho Rupestre
+        grade: V
+        length: "#m"
+        protection: "0+2"
+        first_ascent: Aneke, Brito
+        stars: 0
+        obs: 'Móvel .3 ao \#4'
+        thecrag_id: null
+      - id: ca-variante-diedro
+        name: Variante Diedro
+        grade: V
+        length: "#m"
+        protection: "0+2"
+        first_ascent: Aneke, Brito
+        stars: 0
+        obs: "Mesma parada que a ``Caminho Rupestre''. Segue na fenda do diedro à direita."
+        thecrag_id: null
+      - id: ca-movelandia
+        name: Movelandia
+        grade: VI
+        length: "#m"
+        protection: "1+2"
+        first_ascent: Aneke, Thibor
+        stars: 0
+        obs: '\#.3 ao \#4'
+        thecrag_id: null
+      - id: ca-arvore-morta
+        name: Árvore morta
+        grade: "VI?"
+        length: "#m"
+        protection: "1+2"
+        first_ascent: Aneke, Thibor
+        stars: 0
+        obs: '\#.3 ao \#4. \CGObs sem repetição.'
+        thecrag_id: null
+      - id: ca-fura-olho
+        name: Fura Olho
+        grade: VI
+        length: "#m"
+        protection: "1"
+        first_ascent: Vini, Lu, Thibor
+        stars: 0
+        obs: '\CGObs Proteções Pendentes (2+2). Saída em um batente raso. Rocha com fendas diagonais, segue com opções de agarras à esquerda.'
+        thecrag_id: null
+      - id: ca-equalizacao-perfeita
+        name: Equalização Perfeita
+        grade: V
+        length: "#m"
+        protection: "0"
+        first_ascent: Vini, Lu, Thibor
+        stars: 0
+        obs: '\CGObs Proteções Pendentes (2+2). Saída na fenda aberta e segue reto e levemente para esquerda com agarras suficientes.'
+        thecrag_id: null
+    media:
+      - layout: overlay
+        image: catedral_cover_rupestre.jpeg
+        caption: Vista de entrada do setor Rupestre.
+    clearpage_after: true
+
+  - id: vale-perdido
+    name: Vale Perdido
+    accent_color: guide_red
+    thecrag_id: null
+    intro_text: >-
+      Primeiro setor desenvolvido na Catedral. O acesso para o Vale é pelo
+      pilar direito, localizado à Oeste. O setor permite escalada em todas
+      as faces, e as conquistas estão só começando.
+    routes:
+      - id: ca-cuozinho
+        name: Cuózinho
+        grade: "3 IVsup"
+        length: 50m
+        protection: "?+2"
+        first_ascent: Aneke, Jonas
+        stars: 0
+        obs: '\#4, \#.75'
+        thecrag_id: null
+      - id: ca-eu-chego-la
+        name: Eu chego lá
+        grade: "VIII?"
+        length: 15m
+        protection: "5+2"
+        first_ascent: Brito Filho e Yam Lima (22/08/2026)
+        stars: 0
+        obs: '\CGObs sem repetições'
+        thecrag_id: null
+      - id: ca-murphy
+        name: Murphy
+        grade: VIIb
+        length: "#m"
+        protection: "?+2"
+        first_ascent: Aneke, Del
+        stars: 1
+        obs: via recomendada
+        thecrag_id: null
+      - id: ca-som-da-laca
+        name: Som da Laca
+        grade: VI
+        length: "25m?"
+        protection: "6+2"
+        first_ascent: conquistador(es)?
+        stars: 0
+        obs: null
+        thecrag_id: null
+      - id: ca-sao-geraldo
+        name: São Geraldo
+        grade: IV
+        length: 20m
+        protection: "5+2"
+        first_ascent: Aneke, Jonas
+        stars: 0
+        obs: null
+        thecrag_id: null
+      - id: ca-legalize-it
+        name: Legalize It
+        grade: Vsup
+        length: 25m
+        protection: "7+2"
+        first_ascent: DelRock, Jonas, Aneke
+        stars: 1
+        obs: via recomendada
+        thecrag_id: null
+      - id: ca-cuo-solitario
+        name: Cuó Solitário
+        grade: VI
+        length: "#m"
+        protection: "3+2"
+        first_ascent: Aneke
+        stars: 0
+        obs: null
+        thecrag_id: null
+    media:
+      - layout: overlay
+        image: catedral_map_vale.jpg
+        caption: Catedral - Vale Perdido.
+    clearpage_after: true

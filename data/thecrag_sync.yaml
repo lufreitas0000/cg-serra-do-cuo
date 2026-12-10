@@ -1,0 +1,4 @@
+# Tracks hashes of routes and media already manually uploaded to TheCrag.
+# Updated via: python3 scripts/build_thecrag_pack.py --mark-synced <zone|slug|all>
+synced_routes: {}
+synced_media: {}

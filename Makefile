@@ -3,8 +3,10 @@ SRC_DIR := $(CURDIR)/src
 BUILD_DIR := $(CURDIR)/build
 EXPORT_DIR := $(BUILD_DIR)/export
 QR_DIR := $(BUILD_DIR)/qrcodes
+GEN_DIR := $(BUILD_DIR)/generated
+MAPS_DIR := $(BUILD_DIR)/maps
 
-export TEXINPUTS := .:$(SRC_DIR)//:$(ENGINE_DIR)/src//:$(CURDIR)/fig//:$(BUILD_DIR)//:
+export TEXINPUTS := .:$(SRC_DIR)//:$(GEN_DIR)//:$(ENGINE_DIR)/src//:$(CURDIR)/fig//:$(MAPS_DIR)//:$(BUILD_DIR)//:
 export LUAINPUTS := .:$(SRC_DIR)//:$(ENGINE_DIR)/src//:
 export LUA_PATH := $(ENGINE_DIR)/src/?.lua;;
 export CG_EXPORT_DIR := $(EXPORT_DIR)
@@ -14,18 +16,30 @@ PYTHON_BIN := $(shell if [ -f ./env/bin/python ]; then echo "./env/bin/python"; 
 
 all: build
 
-.PHONY: all init-dirs build validate check-assets site clean
+.PHONY: all init-dirs generate-tex render-maps build validate check-assets site thecrag-pack test clean
+
+generate-tex: init-dirs
+	@$(PYTHON_BIN) scripts/generate_tex.py --out $(GEN_DIR)
+
+render-maps: init-dirs
+	@$(PYTHON_BIN) scripts/render_maps.py --build $(BUILD_DIR) --strict
 
 check-assets:
-	@$(PYTHON_BIN) scripts/check_assets.py
+	@$(PYTHON_BIN) scripts/check_assets.py --build $(BUILD_DIR)
 
 site:
 	@$(PYTHON_BIN) scripts/build_site.py --build $(BUILD_DIR)
 
-init-dirs:
-	@mkdir -p $(BUILD_DIR) $(EXPORT_DIR) $(QR_DIR)
+thecrag-pack: render-maps
+	@$(PYTHON_BIN) scripts/build_thecrag_pack.py --out $(BUILD_DIR)/thecrag_pack
 
-build: init-dirs check-assets
+test:
+	@$(PYTHON_BIN) -m pytest -v tests/
+
+init-dirs:
+	@mkdir -p $(BUILD_DIR) $(EXPORT_DIR) $(QR_DIR) $(GEN_DIR) $(MAPS_DIR)
+
+build: init-dirs generate-tex render-maps check-assets
 	@$(PYTHON_BIN) scripts/write_edition.py --out $(BUILD_DIR)
 	@echo "Pass 1 - Data Extraction"
 	@lualatex --interaction=batchmode --halt-on-error --output-directory=$(BUILD_DIR) src/main.tex
@@ -38,7 +52,7 @@ build: init-dirs check-assets
 	@mv $(BUILD_DIR)/main.pdf $(BUILD_DIR)/serra_do_cuo.pdf
 
 validate:
-	@$(PYTHON_BIN) scripts/check_assets.py --pdf $(BUILD_DIR)/serra_do_cuo.pdf
+	@$(PYTHON_BIN) scripts/check_assets.py --build $(BUILD_DIR) --pdf $(BUILD_DIR)/serra_do_cuo.pdf
 	@echo "Validating logs..."
 	@bash $(ENGINE_DIR)/scripts/parse_logs.sh $(BUILD_DIR)/main.log
 	@echo "Validating fonts..."

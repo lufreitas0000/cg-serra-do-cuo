@@ -1,0 +1,250 @@
+id: talhado_dos_americanos
+title: TALHADO DOS AMERICANOS
+subtitle: null
+cover_image: talhado_act_boca_torta.jpg
+thecrag_url: https://www.thecrag.com/en/climbing/brazil/area/14373559644
+thecrag_label: "TheCrag: Talhado dos Americanos"
+intro_columns:
+  left: Setor com as primeiras vias do Cuó.
+  right: ""
+clearpage_after_intro: true
+
+sectors:
+  - id: setor-da-entrada
+    name: Setor da Entrada
+    accent_color: guide_cyan
+    thecrag_id: null
+    route_image_right:
+      image: talhado_act_boca_torta.jpg
+      caption: Conquista Boca Torta.
+    routes:
+      - id: ta-free-solo
+        name: Free Solo
+        grade: IIsup
+        length: "#m"
+        protection: "?+2"
+        first_ascent: conquistador(es)?
+        stars: 0
+        obs: Free solo
+        thecrag_id: null
+      - id: ta-via-do-bloco
+        name: Via do Bloco
+        grade: Proj
+        length: "#m"
+        protection: "?+2"
+        first_ascent: conquistador(es)?
+        stars: 0
+        obs: Nome/grau não confirmados
+        thecrag_id: null
+      - id: ta-boca-torta
+        name: Boca Torta
+        grade: VI
+        length: "#m"
+        protection: "?+2"
+        first_ascent: Brito Filho e Patrício Fernandes
+        stars: 0
+        obs: Primeira via esportiva do Cuó
+        thecrag_id: null
+      - id: ta-fenda-das-irmas
+        name: Fenda das Irmãs
+        grade: V
+        length: "#m"
+        protection: Móvel
+        first_ascent: conquistador(es)?
+        stars: 0
+        obs: null
+        thecrag_id: null
+      - id: ta-fendona
+        name: Fendona
+        grade: V
+        length: "#m"
+        protection: Móvel
+        first_ascent: conquistador(es)?
+        stars: 0
+        obs: null
+        thecrag_id: null
+    clearpage_after: true
+
+  - id: parte-alta
+    name: Parte Alta
+    accent_color: guide_green
+    thecrag_id: null
+    intro_single: Fica na face leste, caracterizada por trechos negativos e vias mais exigentes.
+    routes:
+      - id: ta-inacabada
+        name: Inacabada
+        grade: Proj
+        length: "#m"
+        protection: 3 chapas
+        first_ascent: conquistador(es)?
+        stars: 0
+        obs: Via inacabada
+        thecrag_id: null
+      - id: ta-du-cuoralho
+        name: Du CuóRalho
+        grade: VIIa
+        length: "#m"
+        protection: "?+2"
+        first_ascent: conquistador(es)?
+        stars: 0
+        obs: null
+        thecrag_id: null
+      - id: ta-o-ronco
+        name: O Ronco
+        grade: VIsup
+        length: "#m"
+        protection: "?+2"
+        first_ascent: conquistador(es)?
+        stars: 0
+        obs: null
+        thecrag_id: null
+      - id: ta-mr-ozzy
+        name: Mr. Ozzy
+        grade: V
+        length: "#m"
+        protection: "?+2"
+        first_ascent: conquistador(es)?
+        stars: 0
+        obs: null
+        thecrag_id: null
+      - id: ta-cuoralina
+        name: CuóRalina
+        grade: Vsup
+        length: "#m"
+        protection: "?+2"
+        first_ascent: conquistador(es)?
+        stars: 0
+        obs: null
+        thecrag_id: null
+      - id: ta-bicho-pau
+        name: Bicho Pau
+        grade: VIsup
+        length: "#m"
+        protection: "?+2"
+        first_ascent: conquistador(es)?
+        stars: 0
+        obs: null
+        thecrag_id: null
+      - id: ta-alucicrazy
+        name: Alucicrazy
+        grade: VIIb
+        length: "#m"
+        protection: "?+2"
+        first_ascent: conquistador(es)?
+        stars: 0
+        obs: null
+        thecrag_id: null
+      - id: ta-nona-sinfonia
+        name: Nona Sinfonia
+        grade: "VIII?"
+        length: "#m"
+        protection: "?+2"
+        first_ascent: conquistador(es)?
+        stars: 0
+        obs: null
+        thecrag_id: null
+      - id: ta-aryado
+        name: Aryado
+        grade: "VIII?"
+        length: "#m"
+        protection: "?+2"
+        first_ascent: conquistador(es)?
+        stars: 0
+        obs: null
+        thecrag_id: null
+    clearpage_after: true
+
+  - id: setor-arvore-da-vida
+    name: Setor Árvore da Vida
+    accent_color: guide_yellow
+    thecrag_id: null
+    routes:
+      - id: ta-ladrao-de-fa
+        name: Ladrão de F.A.
+        grade: VI
+        length: "#m"
+        protection: "?+2"
+        first_ascent: conquistador(es)?
+        stars: 0
+        obs: null
+        thecrag_id: null
+      - id: ta-arvore-da-vida
+        name: Árvore da vida
+        grade: IVsup
+        length: "#m"
+        protection: "?+2"
+        first_ascent: conquistador(es)?
+        stars: 0
+        obs: null
+        thecrag_id: null
+      - id: ta-todos-por-um
+        name: Todos por um
+        grade: Vsup
+        length: "#m"
+        protection: "?+2"
+        first_ascent: conquistador(es)?
+        stars: 0
+        obs: null
+        thecrag_id: null
+      - id: ta-faltou-cuo
+        name: Faltou Cuó
+        grade: V
+        length: "#m"
+        protection: "?+2"
+        first_ascent: conquistador(es)?
+        stars: 0
+        obs: null
+        thecrag_id: null
+      - id: ta-sao-longuinho-e-foda
+        name: São Longuinho é foda
+        grade: V
+        length: "#m"
+        protection: "?+2"
+        first_ascent: conquistador(es)?
+        stars: 0
+        obs: null
+        thecrag_id: null
+    clearpage_after: true
+
+  - id: ceisao
+    name: Ceisão
+    accent_color: guide_orange
+    thecrag_id: null
+    routes:
+      - id: ta-ceisao
+        name: Ceisão
+        grade: VIsup
+        length: "#m"
+        protection: "?+2"
+        first_ascent: Brito e Aneke
+        stars: 0
+        obs: null
+        thecrag_id: null
+      - id: ta-olho-gordo
+        name: Olho gordo
+        grade: V
+        length: "#m"
+        protection: "?+2"
+        first_ascent: Brito e Aneke
+        stars: 0
+        obs: null
+        thecrag_id: null
+      - id: ta-jacaronte
+        name: Jacaronte
+        grade: V
+        length: "#m"
+        protection: "?+2"
+        first_ascent: Brito, Patrício e Aneke
+        stars: 0
+        obs: null
+        thecrag_id: null
+      - id: ta-chamine-blackout
+        name: Chaminé blackout
+        grade: IIsup
+        length: "#m"
+        protection: "?+2"
+        first_ascent: Brito e Patrício
+        stars: 0
+        obs: null
+        thecrag_id: null
+    clearpage_after: true

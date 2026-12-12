@@ -261,19 +261,7 @@ def _render_metric_svg(
         '  <g id="north_arrow" transform="translate(756, 46)"><circle cx="0" cy="0" r="15" fill="none" stroke="#231F20" stroke-width="1.5"/><path d="M 0,-11 L 5,6 L 0,2 L -5,6 Z" fill="#231F20"/><text x="0" y="-19" text-anchor="middle" font-family="Barlow Condensed, sans-serif" font-weight="700" font-size="12" fill="#231F20">N</text></g>',
     ]
 
-    # Trails clipped to viewport
-    svg.append('  <g id="gpx_trails" fill="none" stroke="#00AEEF" stroke-width="2" stroke-dasharray="6,5" opacity="0.85">')
-    for tr in trails:
-        seg: list[str] = []
-        for lat, lon in tr["points"]:
-            if south - 0.001 <= lat <= north + 0.001 and west - 0.001 <= lon <= east + 0.001:
-                x, y = proj(lat, lon)
-                seg.append(f"{x:.1f},{y:.1f}")
-        if len(seg) >= 2:
-            svg.append(f'    <polyline id="trail__{escape(tr["id"])}" points="{" ".join(seg)}"/>')
-    svg.append("  </g>")
-
-    # Landmarks
+    # Landmarks (underneath)
     svg.append('  <g id="landmarks">')
     for lm in landmarks:
         if lm.get("bounds"):
@@ -303,6 +291,18 @@ def _render_metric_svg(
         svg.append(
             f'    <text x="{rx + w/2:.1f}" y="{ry - 5:.1f}" text-anchor="middle" font-family="Barlow Condensed, sans-serif" font-size="12" font-weight="700" fill="#231F20">{escape(sec["name"])} ({sec["route_count"]})</text>'
         )
+    svg.append("  </g>")
+
+    # Trails overlaid on top of landmarks and sector boxes
+    svg.append('  <g id="gpx_trails" fill="none" stroke="#00AEEF" stroke-width="2.2" stroke-dasharray="6,5" opacity="0.95">')
+    for tr in trails:
+        seg: list[str] = []
+        for lat, lon in tr["points"]:
+            if south - 0.001 <= lat <= north + 0.001 and west - 0.001 <= lon <= east + 0.001:
+                x, y = proj(lat, lon)
+                seg.append(f"{x:.1f},{y:.1f}")
+        if len(seg) >= 2:
+            svg.append(f'    <polyline id="trail__{escape(tr["id"])}" points="{" ".join(seg)}"/>')
     svg.append("  </g>")
 
     # Metric scale bar

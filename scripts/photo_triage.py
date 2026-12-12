@@ -37,28 +37,61 @@ from guide_data import load_guide, load_manifest
 IMAGE_EXTS = {".jpg", ".jpeg", ".png"}
 GPS_IFD_TAG = 34853
 
-TERRAIN_TAGS = [
-    ("rampa", "Rampa"),
-    ("corredor", "Corredor"),
-    ("gruta_teto", "Gruta / Teto"),
-    ("canal_fenda", "Canal / Fenda"),
-    ("passagem_interna", "Passagem interna"),
-    ("erosao", "Erosão na base"),
-    ("bloco_solto", "Bloco solto"),
-    ("sombra_manha", "Sombra manhã"),
-    ("sombra_tarde", "Sombra tarde"),
-    ("parede_negativa", "Negativo / Teto"),
+PHOTO_KINDS = [
+    ("topo_base", "Parede / Topo (chão)"),
+    ("acao", "Ação / Escalada"),
+    ("capa", "Paisagem / Vista"),
+    ("drone_aereo", "Aérea / Drone / Mapa"),
 ]
 
-PHOTO_KINDS = [
-    ("drone_aereo", "Drone / Aérea"),
-    ("topo_base", "Topo (parede limpa)"),
-    ("acao", "Ação / Escalada"),
-    ("capa", "Capa / Vista"),
-    ("acesso", "Trilha / Acesso"),
-    ("detalhe_3d", "Detalhe 3D / Base"),
-    ("map_raster", "Mapa / Croqui"),
-]
+TAGS_BY_KIND = {
+    "topo_base": [
+        ("parede_limpa", "Limpa p/ traçar linhas"),
+        ("ja_rabiscada", "Já tem linhas/letras"),
+        ("mostra_base", "Mostra base/saída"),
+        ("mostra_parada", "Mostra topo/parada"),
+        ("negativo_teto", "Negativo / Teto"),
+        ("fenda_diedro", "Fenda / Diedro"),
+        ("sombra_manha", "Sombra manhã"),
+        ("sombra_tarde", "Sombra tarde"),
+    ],
+    "acao": [
+        ("conquista", "Conquista / F.A."),
+        ("crux", "Trecho crux"),
+        ("movel", "Proteção móvel"),
+        ("multipitch", "Multi-pitch"),
+        ("boa_capa", "Candidata a capa"),
+        ("comunidade", "Comunidade / Galera"),
+    ],
+    "capa": [
+        ("boa_capa", "Candidata a capa"),
+        ("visao_geral", "Visão geral da zona"),
+        ("acesso_trilha", "Mostra trilha/acesso"),
+        ("rampa", "Rampa"),
+        ("corredor", "Corredor"),
+        ("gruta_teto", "Gruta / Teto"),
+        ("passagem_interna", "Passagem interna"),
+        ("sombra", "Sombra na base"),
+    ],
+    "drone_aereo": [
+        ("zenital_norte", "Alinhada ao Norte"),
+        ("contorno_nitido", "Contorno nítido p/ SVG"),
+        ("conecta_setores", "Conecta setores"),
+        ("corredor", "Corredor"),
+        ("rampa", "Rampa"),
+        ("gruta_teto", "Gruta / Teto"),
+        ("passagem_interna", "Passagem interna"),
+        ("satelite", "Satélite"),
+        ("croqui_pronto", "Croqui / Mapa pronto"),
+    ],
+}
+
+# Preserve compatibility with legacy kinds saved before simplification
+LEGACY_KIND_MAP = {
+    "detalhe_3d": "topo_base",
+    "map_raster": "drone_aereo",
+    "acesso": "capa",
+}
 
 DIRECTIONS = ["", "Zenital", "N", "NE", "E", "SE", "S", "SW", "W", "NW"]
 
@@ -169,7 +202,16 @@ def save_triage_db(path: Path, items: dict[str, dict[str, Any]]) -> None:
 def scan_source_photos(
     source_dir: Path,
     sector_centers: list[dict[str, Any]],
+    cache_path: Path | None = None,
 ) -> list[dict[str, Any]]:
+    exif_cache: dict[str, dict[str, Any]] = {}
+    if cache_path and cache_path.is_file():
+        try:
+            exif_cache = json.loads(cache_path.read_text(encoding="utf-8"))
+        except Exception:
+            exif_cache = {}
+    cache_dirty = False
+
     photos: list[dict[str, Any]] = []
     for p in sorted(source_dir.rglob("*")):
         if not p.is_file() or p.suffix.lower() not in IMAGE_EXTS:
@@ -178,7 +220,16 @@ def scan_source_photos(
             continue
         rel = p.relative_to(source_dir).as_posix()
         pid = hashlib.sha1(rel.encode("utf-8")).hexdigest()[:12]
-        meta = extract_exif_meta(p)
+        st = p.stat()
+        sig = f"{int(st.st_mtime)}:{st.st_size}"
+        cached = exif_cache.get(rel)
+        if cached and cached.get("sig") == sig:
+            meta = cached["meta"]
+        else:
+            meta = extract_exif_meta(p)
+            exif_cache[rel] = {"sig": sig, "meta": meta}
+            cache_dirty = True
+
         zone, sector, kind = guess_from_folder(rel, meta["width"])
         near = nearest_sector(meta["gps"], sector_centers)
         near_info = None
@@ -202,6 +253,10 @@ def scan_source_photos(
             "suggested_kind": kind,
             "suggested_name": suggest_filename(zone, sector, kind, p.stem, p.suffix),
         })
+
+    if cache_path and cache_dirty:
+        cache_path.parent.mkdir(parents=True, exist_ok=True)
+        cache_path.write_text(json.dumps(exif_cache, ensure_ascii=False), encoding="utf-8")
     return photos
 
 
@@ -309,6 +364,7 @@ HTML_PAGE = """<!doctype html>
     <option value="all">Todas</option>
     <option value="publish">Publicar</option>
     <option value="map_ref">Ref. 3D (Mapa)</option>
+    <option value="skip">Puladas</option>
     <option value="discard">Descartadas</option>
   </select>
   <span class="stats" id="stats">Carregando...</span>
@@ -340,7 +396,7 @@ HTML_PAGE = """<!doctype html>
       <label>Visada câmera<select id="in-dir"></select></label>
     </div>
     <div>
-      <label style="margin-bottom:5px">Características 3D / Terreno (clique múltiplo)</label>
+      <label style="margin-bottom:5px">Tags contextuais (mudam conforme o Tipo)</label>
       <div class="tags" id="tags"></div>
     </div>
     <label>Descrição / Anotações 3D (rampa, corredor, vias visíveis...)
@@ -358,8 +414,10 @@ HTML_PAGE = """<!doctype html>
   </div>
 </div>
 <script>
-let STATE = {photos:[], saved:{}, zones:[], kinds:[], tags:[], dirs:[]};
+let STATE = {photos:[], saved:{}, zones:[], kinds:[], tags_by_kind:{}, legacy_kind_map:{}, dirs:[]};
+let PHOTOS_BY_ID = {};
 let FILTERED = [];
+let HISTORY = [];
 let IDX = 0;
 let CURRENT_DEC = "map_ref";
 let LAST_CREDIT = "Lu";
@@ -367,6 +425,7 @@ let LAST_CREDIT = "Lu";
 async function boot(){
   const res = await fetch("/api/state");
   STATE = await res.json();
+  PHOTOS_BY_ID = Object.fromEntries(STATE.photos.map(p => [p.id, p]));
   // Populate folders
   const fSel = document.getElementById("f-folder");
   const folders = [...new Set(STATE.photos.map(p => p.folder))].sort();
@@ -380,21 +439,14 @@ async function boot(){
   STATE.kinds.forEach(([v,lbl]) => { const o = document.createElement("option"); o.value=v; o.textContent=lbl; kSel.appendChild(o); });
   const dSel = document.getElementById("in-dir");
   STATE.dirs.forEach(d => { const o = document.createElement("option"); o.value=d; o.textContent=d || "(não informada)"; dSel.appendChild(o); });
-  // Tags
-  const tWrap = document.getElementById("tags");
-  STATE.tags.forEach(([v,lbl]) => {
-    const b = document.createElement("span"); b.className="tag"; b.dataset.v=v; b.textContent=lbl;
-    b.onclick = () => b.classList.toggle("on");
-    tWrap.appendChild(b);
-  });
   // Decision buttons
   document.querySelectorAll(".dec-btn").forEach(b => b.onclick = () => setDecision(b.dataset.v));
   zSel.onchange = () => { populateSectors(zSel.value, ""); updateTargetName(); };
   document.getElementById("in-sector").onchange = updateTargetName;
-  kSel.onchange = updateTargetName;
+  kSel.onchange = () => { renderTagsForKind(kSel.value, getSelectedTags()); updateTargetName(); };
   fSel.onchange = applyFilter;
   document.getElementById("f-status").onchange = applyFilter;
-  document.getElementById("btn-prev").onclick = () => { if(IDX>0){ IDX--; render(); } };
+  document.getElementById("btn-prev").onclick = goPrev;
   document.getElementById("btn-save").onclick = saveAndNext;
   document.addEventListener("keydown", e => {
     if(e.ctrlKey && e.key === "Enter"){ e.preventDefault(); saveAndNext(); return; }
@@ -404,9 +456,50 @@ async function boot(){
     if(e.key==="3") setDecision("discard");
     if(e.key==="4") setDecision("skip");
     if(e.key==="ArrowRight") { if(IDX<FILTERED.length-1){IDX++; render();} }
-    if(e.key==="ArrowLeft") { if(IDX>0){IDX--; render();} }
+    if(e.key==="ArrowLeft") { goPrev(); }
   });
   applyFilter();
+}
+
+function getSelectedTags(){
+  return [...document.querySelectorAll("#tags .tag.on")].map(t => t.dataset.v);
+}
+
+function renderTagsForKind(kind, selectedList){
+  const tWrap = document.getElementById("tags");
+  tWrap.innerHTML = "";
+  const active = new Set(selectedList || []);
+  const defs = STATE.tags_by_kind[kind] || STATE.tags_by_kind["capa"] || [];
+  defs.forEach(([v,lbl]) => {
+    const b = document.createElement("span");
+    b.className = "tag" + (active.has(v) ? " on" : "");
+    b.dataset.v = v;
+    b.textContent = lbl;
+    b.onclick = () => b.classList.toggle("on");
+    tWrap.appendChild(b);
+  });
+}
+
+function goPrev(){
+  if(IDX > 0){
+    IDX--;
+    render();
+    return;
+  }
+  while(HISTORY.length > 0){
+    const prevId = HISTORY.pop();
+    const prevPhoto = PHOTOS_BY_ID[prevId];
+    if(!prevPhoto) continue;
+    const existingIdx = FILTERED.findIndex(x => x.id === prevId);
+    if(existingIdx >= 0){
+      IDX = existingIdx;
+    } else {
+      FILTERED.unshift(prevPhoto);
+      IDX = 0;
+    }
+    render();
+    return;
+  }
 }
 
 function setDecision(v){
@@ -470,23 +563,24 @@ function render(){
 
   const zone = rec ? rec.zone : p.suggested_zone;
   const sector = rec ? rec.sector : p.suggested_sector;
+  const rawKind = rec ? rec.kind : p.suggested_kind;
+  const kind = STATE.legacy_kind_map[rawKind] || rawKind;
   document.getElementById("in-zone").value = zone;
   populateSectors(zone, sector);
-  document.getElementById("in-kind").value = rec ? rec.kind : p.suggested_kind;
-  document.getElementById("in-dir").value = rec ? (rec.camera_dir || "") : (p.suggested_kind === "drone_aereo" ? "Zenital" : "");
+  document.getElementById("in-kind").value = kind;
+  document.getElementById("in-dir").value = rec ? (rec.camera_dir || "") : (kind === "drone_aereo" ? "Zenital" : "");
   document.getElementById("in-notes").value = rec ? (rec.notes || "") : "";
   document.getElementById("in-photo-credit").value = rec ? (rec.photographer || LAST_CREDIT) : LAST_CREDIT;
   document.getElementById("in-target-name").value = rec ? rec.target_name : p.suggested_name;
-  const activeTags = new Set(rec ? (rec.terrain_tags || []) : []);
-  document.querySelectorAll("#tags .tag").forEach(t => t.classList.toggle("on", activeTags.has(t.dataset.v)));
-  setDecision(rec ? rec.decision : (p.suggested_kind === "drone_aereo" ? "map_ref" : "publish"));
+  renderTagsForKind(kind, rec ? (rec.terrain_tags || []) : []);
+  setDecision(rec ? rec.decision : (kind === "drone_aereo" ? "map_ref" : "publish"));
 }
 
 async function saveAndNext(){
   const p = FILTERED[IDX]; if(!p) return;
   const credit = document.getElementById("in-photo-credit").value.trim() || "Lu";
   LAST_CREDIT = credit;
-  const tags = [...document.querySelectorAll("#tags .tag.on")].map(t => t.dataset.v);
+  const tags = getSelectedTags();
   const payload = {
     id: p.id,
     rel_path: p.rel_path,
@@ -505,6 +599,7 @@ async function saveAndNext(){
   };
   await fetch("/api/save", {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify(payload)});
   STATE.saved[p.id] = payload;
+  if(HISTORY[HISTORY.length - 1] !== p.id) HISTORY.push(p.id);
   if(document.getElementById("f-status").value === "pending"){
     FILTERED.splice(IDX, 1);
     if(IDX >= FILTERED.length) IDX = Math.max(0, FILTERED.length - 1);
@@ -539,7 +634,7 @@ def run_server(root: Path, source_dir: Path, host: str, port: int) -> None:
         zones_meta.append({"id": z["id"], "title": z["title"], "sectors": secs})
 
     print(f"Scanning {source_dir} ...")
-    photos = scan_source_photos(source_dir, sector_centers)
+    photos = scan_source_photos(source_dir, sector_centers, cache_path=cache_dir / "scan_index.json")
     photos_by_id = {p["id"]: p for p in photos}
     saved = load_triage_db(triage_path)
     print(f"Found {len(photos)} photos ({len(saved)} already triaged). Serving at http://{host}:{port}")
@@ -572,7 +667,8 @@ def run_server(root: Path, source_dir: Path, host: str, port: int) -> None:
                     "saved": saved,
                     "zones": zones_meta,
                     "kinds": PHOTO_KINDS,
-                    "tags": TERRAIN_TAGS,
+                    "tags_by_kind": TAGS_BY_KIND,
+                    "legacy_kind_map": LEGACY_KIND_MAP,
                     "dirs": DIRECTIONS,
                 })
                 return

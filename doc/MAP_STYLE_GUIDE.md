@@ -4,8 +4,9 @@ Este documento padroniza o desenho de plantas de setores (estilo Teju) e overlay
 
 ## 1. Onde salvar cada arquivo
 
-- **Plantas de setor (SVG leve, versionado no Git):** `assets/maps/<zona>/<setor>.svg`
-- **Overlays de foto-topo (SVG leve, versionado no Git):** `assets/topos/<zona>/<nome>_topo.svg`
+- **Template mestre de elementos (Affinity Assets):** `assets/templates/sector_map_template.svg`
+- **Plantas de setor (SVG leve, versionado no Git):** `assets/maps/<zona>/<setor>.svg` *(sempre alinhadas ao **Norte para cima**, com seta `N`)*
+- **Overlays de foto-topo (SVG leve, versionado no Git):** `assets/topos/<zona>/<nome>_topo.svg` *(usar `preserveAspectRatio="xMidYMid meet"` e `viewBox` proporcional à foto para evitar crop)*
 - **Fotos limpas de parede/ação (binário, DVC):** `fig/<arquivo>.jpg` (catalogadas em `data/media_manifest.yaml`)
 
 ## 2. Paleta padrão (espelhada em `data/style_tokens.yaml`)

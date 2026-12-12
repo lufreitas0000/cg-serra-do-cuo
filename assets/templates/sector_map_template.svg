@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Template mestre de elementos visuais para mapas de setor do Guia Serra do Cuó (Affinity Desktop / iPad).
+  Abra este arquivo no Affinity para copiar ou arrastar os símbolos para o painel Assets.
+  Regra de orientação: todos os mapas devem ser alinhados ao NORTE para cima.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520">
+  <rect width="800" height="520" fill="#FFFFFF"/>
+
+  <g font-family="Barlow Condensed, sans-serif" fill="#231F20">
+    <text x="28" y="38" font-size="22" font-weight="700">TEMPLATE DE MAPAS DE SETOR — SERRA DO CUÓ (ESTILO TEJU)</text>
+    <text x="28" y="58" font-size="13" fill="#666666">Elementos reutilizáveis (Affinity Assets) · Mapas sempre alinhados ao Norte · Badges nomeados como badge__&lt;route_id&gt;</text>
+  </g>
+  <line x1="28" y1="70" x2="772" y2="70" stroke="#D8DBCE" stroke-width="1.5"/>
+
+  <!-- Column 1: Orientation & Contours -->
+  <g font-family="Barlow Condensed, sans-serif" font-size="13" fill="#4A4A4A">
+    <text x="28" y="96" font-weight="700" fill="#231F20">1. ORIENTAÇÃO E PAREDES</text>
+
+    <!-- North arrow -->
+    <g id="asset_north_arrow" transform="translate(60, 140)">
+      <circle cx="0" cy="0" r="18" fill="none" stroke="#231F20" stroke-width="1.5"/>
+      <path d="M 0,-13 L 6,7 L 0,2 L -6,7 Z" fill="#231F20"/>
+      <text x="0" y="-22" text-anchor="middle" font-weight="700" font-size="13" fill="#231F20">N</text>
+    </g>
+    <text x="95" y="144">Seta Norte (obrigatória)</text>
+
+    <!-- Wall contour -->
+    <path id="asset_wall_contour" d="M 32,202 C 75,182 145,186 205,204" fill="none" stroke="#231F20" stroke-width="5" stroke-linecap="round"/>
+    <text x="32" y="224">Contorno da parede (#231F20, 5px)</text>
+
+    <!-- Cave / overhang dashed -->
+    <path id="asset_cave_outline" d="M 32,268 C 58,238 145,238 175,274" fill="none" stroke="#231F20" stroke-width="2" stroke-dasharray="6,6"/>
+    <text x="32" y="294">Gruta / teto / passagem (#231F20 tracejado)</text>
+
+    <!-- Erosion line -->
+    <path id="asset_erosion" d="M 32,334 C 82,318 138,348 195,332" fill="none" stroke="#8C4A2F" stroke-width="2" stroke-dasharray="4,4"/>
+    <text x="32" y="356">Erosão / atenção na base (#8C4A2F)</text>
+  </g>
+
+  <!-- Column 2: Trails, Vegetation, Boulders, Camera -->
+  <g font-family="Barlow Condensed, sans-serif" font-size="13" fill="#4A4A4A">
+    <text x="295" y="96" font-weight="700" fill="#231F20">2. TRILHAS, TERRENO E CÂMERA</text>
+
+    <!-- Main trail -->
+    <path id="asset_trail_main" d="M 298,132 L 485,132" fill="none" stroke="#00AEEF" stroke-width="3" stroke-dasharray="10,8" stroke-linecap="round"/>
+    <text x="298" y="152">Trilha principal (#00AEEF)</text>
+
+    <!-- Sector trail -->
+    <path id="asset_trail_sector" d="M 298,184 L 485,184" fill="none" stroke="#6BBF59" stroke-width="2" stroke-dasharray="6,6" stroke-linecap="round"/>
+    <text x="298" y="204">Trilha de setor (#6BBF59)</text>
+
+    <!-- Boulder & Trees -->
+    <g id="asset_boulder" transform="translate(328, 252)">
+      <path d="M -28,-8 C -15,-24 18,-20 28,-2 C 34,14 10,26 -14,22 C -32,18 -36,4 -28,-8 Z" fill="#9FA4A8"/>
+    </g>
+    <text x="372" y="256">Bloco / pedra (#9FA4A8)</text>
+
+    <g id="asset_tree" transform="translate(322, 314)">
+      <circle cx="-6" cy="0" r="16" fill="#A3D39C"/>
+      <circle cx="10" cy="6" r="12" fill="#A3D39C"/>
+    </g>
+    <text x="372" y="318">Árvore / sombra (#A3D39C)</text>
+
+    <!-- Intertwined tree on wall icon -->
+    <path id="asset_wall_tree" d="M 314,356 L 324,360 L 314,364 L 324,368 L 314,372 L 324,376" fill="none" stroke="#2D7A3E" stroke-width="1.8" stroke-linejoin="round"/>
+    <text x="372" y="370">Árvore na parede</text>
+
+    <!-- Camera icon with FOV rays -->
+    <g id="asset_camera_fov" transform="translate(322, 428)">
+      <rect x="-12" y="-8" width="24" height="16" rx="3" fill="#EC008C"/>
+      <circle cx="0" cy="0" r="4.5" fill="#FFFFFF"/>
+      <line x1="-10" y1="-12" x2="-18" y2="-26" stroke="#EC008C" stroke-width="2"/>
+      <line x1="0" y1="-13" x2="0" y2="-29" stroke="#EC008C" stroke-width="2"/>
+      <line x1="10" y1="-12" x2="18" y2="-26" stroke="#EC008C" stroke-width="2"/>
+    </g>
+    <text x="372" y="432">Ponto de foto-topo (#EC008C)</text>
+
+    <!-- Neighbor sector arrow -->
+    <g id="asset_sector_arrow" transform="translate(298, 476)">
+      <text x="0" y="4" font-size="13" fill="#4A4A4A">SETOR VIZINHO</text>
+      <path d="M 82,0 L 106,0 M 100,-4 L 106,0 L 100,4" fill="none" stroke="#4A4A4A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <!-- Column 3: Dynamic Badges & Grade Colors -->
+  <g font-family="Barlow Condensed, sans-serif" font-size="13" fill="#4A4A4A">
+    <text x="560" y="96" font-weight="700" fill="#231F20">3. BADGES E CORES DE GRAU</text>
+    <text x="560" y="114" font-size="11" fill="#666666">No mapa real, nomeie o grupo como badge__&lt;slug&gt;:</text>
+    <text x="560" y="128" font-size="11" fill="#666666">o build preenche cor e número automaticamente.</text>
+
+    <g transform="translate(574, 158)" font-weight="700" text-anchor="middle" dominant-baseline="central">
+      <rect x="-12" y="-11" width="24" height="22" fill="#00AEEF"/><text x="0" y="1" fill="#FFF">1</text>
+    </g>
+    <text x="598" y="162">guide_cyan (#00AEEF) · até IV</text>
+
+    <g transform="translate(574, 192)" font-weight="700" text-anchor="middle" dominant-baseline="central">
+      <rect x="-12" y="-11" width="24" height="22" fill="#009640"/><text x="0" y="1" fill="#FFF">2</text>
+    </g>
+    <text x="598" y="196">guide_green (#009640) · V / Vsup</text>
+
+    <g transform="translate(574, 226)" font-weight="700" text-anchor="middle" dominant-baseline="central">
+      <rect x="-12" y="-11" width="24" height="22" fill="#F29400"/><text x="0" y="1" fill="#FFF">3</text>
+    </g>
+    <text x="598" y="230">guide_yellow (#F29400) · VI / VIsup</text>
+
+    <g transform="translate(574, 260)" font-weight="700" text-anchor="middle" dominant-baseline="central">
+      <rect x="-12" y="-11" width="24" height="22" fill="#F05A28"/><text x="0" y="1" fill="#FFF">4</text>
+    </g>
+    <text x="598" y="264">guide_orange (#F05A28) · VIIa–VIIc</text>
+
+    <g transform="translate(574, 294)" font-weight="700" text-anchor="middle" dominant-baseline="central">
+      <rect x="-12" y="-11" width="24" height="22" fill="#BE1E2D"/><text x="0" y="1" fill="#FFF">5</text>
+    </g>
+    <text x="598" y="298">guide_red (#BE1E2D) · VIIIa–VIIIc</text>
+
+    <g transform="translate(574, 328)" font-weight="700" text-anchor="middle" dominant-baseline="central">
+      <rect x="-12" y="-11" width="24" height="22" fill="#92278F"/><text x="0" y="1" fill="#FFF">6</text>
+    </g>
+    <text x="598" y="332">guide_purple (#92278F) · IX+</text>
+
+    <g transform="translate(574, 362)" font-weight="700" text-anchor="middle" dominant-baseline="central">
+      <rect x="-12" y="-11" width="24" height="22" fill="#3A3A3C"/><text x="0" y="1" fill="#FFF">7</text>
+    </g>
+    <text x="598" y="366">guide_gray (#3A3A3C) · Proj / ?</text>
+
+    <!-- Blank placeholder badge to copy -->
+    <g id="asset_badge_placeholder" transform="translate(574, 412)" font-weight="700" text-anchor="middle" dominant-baseline="central">
+      <rect x="-12" y="-11" width="24" height="22" fill="#888888"/><text x="0" y="1" fill="#FFF">?</text>
+    </g>
+    <text x="598" y="416">Badge genérico (duplicar e renomear)</text>
+  </g>
+</svg>

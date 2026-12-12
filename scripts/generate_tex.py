@@ -80,7 +80,11 @@ def _render_sector(sector: dict[str, Any]) -> list[str]:
             f"\\CGDoubleTextSection{{}}{{\n{cols.get('left', '')}\n}}{{}}{{\n{cols.get('right', '')}\n}}%"
         )
     elif sector.get("intro_text"):
-        lines.append(f"{sector['intro_text']}%")
+        if sector.get("route_image_right"):
+            lines.append(f"{sector['intro_text']}%")
+        else:
+            lines.append(sector["intro_text"])
+            lines.append("")
 
     for item in sector.get("media_before_routes") or []:
         lines.append(_render_media_item(item))

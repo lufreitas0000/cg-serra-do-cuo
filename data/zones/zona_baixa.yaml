@@ -160,7 +160,7 @@ sectors:
       - layout: overlay
         image: zona_baixa_map_muro.jpg
         caption: null
-      - layout: full_width
+      - layout: overlay
         svg: assets/topos/zona_baixa/muro_de_pedra_topo.svg
         caption: Bloco Muro de Pedra — foto-topo com badges e legenda sincronizados automaticamente.
 

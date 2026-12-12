@@ -63,3 +63,12 @@ def test_generate_tex_writes_all_zones_and_escapes_hashes(tmp_path: Path):
     assert r"\CGRoute{Alemanha Oriental}{IVsup}{\#m}{?+2}{Brito, Geraldo}" in zb
     assert (tmp_path / "zones_input.tex").is_file()
     assert (tmp_path / "credits.tex").is_file()
+
+
+def test_intro_text_has_paragraph_break_before_standalone_routes(tmp_path: Path):
+    """Regression test: intro_text must end its paragraph before \\begin{CGSectorRoutes}."""
+    generate_tex.generate_all(ROOT, tmp_path)
+    cat = (tmp_path / "zones" / "catedral.tex").read_text(encoding="utf-8")
+    assert "começando.\n\n\\begin{CGSectorRoutes}" in cat
+    par = (tmp_path / "zones" / "paraiso.tex").read_text(encoding="utf-8")
+    assert "dificuldades.\n\n\\begin{CGSectorRoutes}" in par

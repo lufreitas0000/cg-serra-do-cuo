@@ -27,6 +27,10 @@ sectors:
     name: Bat Caverna
     accent_color: guide_cyan
     thecrag_id: null
+    geo:
+      bounds:
+        nw: [-5.902562764769314, -37.2708994798483]
+        se: [-5.902799544037124, -37.270889130223885]
     intro_text: >-
       Setor com a maior concentração de vias de 4os e 5os. Acesso ao setor
       se dá pelo portal do inferno à esquerda das pinturas Rupestres. Após
@@ -164,6 +168,10 @@ sectors:
     name: Face Leste - Blocões da Catedral
     accent_color: guide_green
     thecrag_id: null
+    geo:
+      bounds:
+        nw: [-5.902650270165904, -37.27081150804112]
+        se: [-5.9029766136875566, -37.27078045916786]
     intro_text: >-
       Parede Leste, acesso margeando a bat caverna pela esquerda, ou
       contornando por cima após o setor do Rupestre e Mansão Wayne. Setor
@@ -179,6 +187,10 @@ sectors:
     name: Corredor das Pedras
     accent_color: guide_green
     thecrag_id: null
+    geo:
+      bounds:
+        nw: [-5.902532909983222, -37.2710236753435]
+        se: [-5.902711009190629, -37.27096675240918]
     intro_text: |-
       Setor característico de um corredor com pedregulhos enormes ao longo de sua extensão. Necessário fazer uma escalaminhada para acessar as vias `A Falta' e `Serenidade', bem como a um mirante no topo com vista panorâmica.
 
@@ -232,6 +244,10 @@ sectors:
     name: Mansão Wayne
     accent_color: guide_yellow
     thecrag_id: null
+    geo:
+      bounds:
+        nw: [-5.9027968677901494, -37.27102468509643]
+        se: [-5.902962282982101, -37.270957629872164]
     intro_text: >-
       Setor de acesso principal por dentro da Bat Caverna---o ``primeiro
       andar''. Essa passagem é por dentro da caverna. Acesso alternativo
@@ -285,6 +301,10 @@ sectors:
     name: Rupestres
     accent_color: guide_orange
     thecrag_id: null
+    geo:
+      bounds:
+        nw: [-5.90242172663467, -37.271222388134724]
+        se: [-5.902835575656496, -37.271134416326916]
     intro_columns:
       left: |-
         Setor com pinturas rupestres. Deu início em Agosto de 2026, com as vias `La Dura no Cuó' e `Aperta com Carinho' em uma visita de Aneke por Cuó.
@@ -398,6 +418,10 @@ sectors:
     name: Vale Perdido
     accent_color: guide_red
     thecrag_id: null
+    geo:
+      bounds:
+        nw: [-5.903697993577143, -37.271325653535314]
+        se: [-5.904069869238442, -37.27085956000529]
     intro_text: >-
       Primeiro setor desenvolvido na Catedral. O acesso para o Vale é pelo
       pilar direito, localizado à Oeste. O setor permite escalada em todas

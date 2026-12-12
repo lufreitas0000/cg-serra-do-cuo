@@ -24,6 +24,10 @@ sectors:
     name: Bloco da Macambira
     accent_color: guide_red
     thecrag_id: null
+    geo:
+      bounds:
+        nw: [-5.902444816501766, -37.27465637259104]
+        se: [-5.90253090535024, -37.274512126434715]
     intro_text: >-
       O bloco mais ao Sul na trilha de acesso à zona do Paraíso. Setor
       agradável com sombra o dia toda devido às arvores e ao bloco do Portal.
@@ -55,6 +59,10 @@ sectors:
     name: Bloco do Portal
     accent_color: guide_purple
     thecrag_id: null
+    geo:
+      bounds:
+        nw: [-5.9026087952526325, -37.27452861170515]
+        se: [-5.9028287999959, -37.274277211261264]
     intro_text: |-
       Possui acesso principal passando pelo Portal do Paraíso e à esquerda do Bloco do Paraíso. Sendo este acesso desnivelado e com pedras soltas. Acesso alternativo pelo Bloco da Macambira, margeando o bloco do Portal pelo sudoeste. Ainda com potencial de expansão na face sudoeste e na aresta à direita da ``No Cuó dos outros é refresco''.
 
@@ -118,6 +126,10 @@ sectors:
     name: Bloco do Paraíso
     accent_color: guide_gray
     thecrag_id: null
+    geo:
+      bounds:
+        nw: [-5.902794461148719, -37.27448246414097]
+        se: [-5.903027396345596, -37.27430421008429]
     intro_text: >-
       Bloco diretamente conectado com o do Portal. Permitindo escalar o dia
       todo na sombra alternando as faces.
@@ -176,6 +188,10 @@ sectors:
     name: Bloco da Fenda Linda
     accent_color: guide_cyan
     thecrag_id: null
+    geo:
+      bounds:
+        nw: [-5.903043041246653, -37.274622271246585]
+        se: [-5.903178630342198, -37.27436362810552]
     intro_text: |-
       Bloco com sombra no ínicio da manhã, mas sem muita vegetação na face principal. Ao seu redor conta com algumas cavernas ``quase refrigeradas'' que permitem se abrigar do calor. Ainda há possibilidade de expansão em outras faces desse bloco.
 
@@ -229,6 +245,10 @@ sectors:
     name: Bloco da Gameleira
     accent_color: guide_green
     thecrag_id: null
+    geo:
+      bounds:
+        nw: [-5.903016966418366, -37.275113343703346]
+        se: [-5.903185583629826, -37.2748879047493]
     intro_text: |-
       Acesso principal ao bloco a partir do bloco da Fenda Linda, seguindo à direita até encontrar à Gameleira. Acesso passando pelos blocos à direita e contornando o bloco.
 
@@ -303,6 +323,10 @@ sectors:
     name: Bloco da Gruta
     accent_color: guide_green
     thecrag_id: null
+    geo:
+      bounds:
+        nw: [-5.903425471949871, -37.27511334370358]
+        se: [-5.903583659115605, -37.27485120538493]
     intro_text: >-
       Bloco ainda sem vias abertas. O maior e mais alto bloco da zona do
       Paraíso. Tem três faces, uma face com negativo com abaulados, um face
@@ -317,6 +341,10 @@ sectors:
     name: Paredão Majestoso
     accent_color: guide_orange
     thecrag_id: null
+    geo:
+      bounds:
+        nw: [-5.90353120205538, -37.27565508439781]
+        se: [-5.904044231059919, -37.27507929545813]
     intro_text: >-
       Paredão imponente, com ganho de altitude de até 150 metros até a base
       e extensão de mais de 100m na sua parte mais alta. Parede

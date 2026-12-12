@@ -16,13 +16,16 @@ PYTHON_BIN := $(shell if [ -f ./env/bin/python ]; then echo "./env/bin/python"; 
 
 all: build
 
-.PHONY: all init-dirs generate-tex render-maps build validate check-assets site thecrag-pack test clean
+.PHONY: all init-dirs generate-tex render-maps geo build validate check-assets site thecrag-pack test clean
 
 generate-tex: init-dirs
 	@$(PYTHON_BIN) scripts/generate_tex.py --out $(GEN_DIR)
 
 render-maps: init-dirs
 	@$(PYTHON_BIN) scripts/render_maps.py --build $(BUILD_DIR) --strict
+
+geo: init-dirs
+	@$(PYTHON_BIN) scripts/export_geo.py --out $(BUILD_DIR)/geo
 
 check-assets:
 	@$(PYTHON_BIN) scripts/check_assets.py --build $(BUILD_DIR)

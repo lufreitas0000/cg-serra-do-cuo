@@ -26,8 +26,8 @@
     <!-- Sector loop trail around boulder -->
     <path d="M 520,255 C 530,210 520,135 462,88 C 390,48 265,68 170,122 C 95,165 62,225 78,288 C 98,358 188,392 292,380 C 392,368 485,318 520,255 Z"
           stroke="#6BBF59" stroke-width="2" stroke-dasharray="6,6"/>
-    <!-- Main approach trail -->
-    <path d="M 38,408 C 120,398 240,398 355,392 C 445,388 518,365 568,318"
+    <!-- Main approach trail arriving from Parking (East, ~100 m) -->
+    <path d="M 465,332 C 505,316 540,295 578,278"
           stroke="#00AEEF" stroke-width="3" stroke-dasharray="10,8"/>
   </g>
 
@@ -38,9 +38,12 @@
 
   <!-- Labels (above contour) -->
   <g id="labels" font-family="Barlow Condensed, sans-serif" font-size="13" fill="#4A4A4A">
-    <text x="298" y="218" text-anchor="middle" font-size="18" font-weight="700" fill="#231F20">BLOCO MURO DE PEDRA</text>
-    <text x="298" y="236" text-anchor="middle" font-size="11" fill="#7A7A7A">Alinhado ao Norte (piloto v2)</text>
-    <text x="48" y="425">TRILHA PRINCIPAL</text>
+    <text x="298" y="224" text-anchor="middle" font-size="18" font-weight="700" fill="#231F20">BLOCO MURO DE PEDRA</text>
+    <!-- Approach trail label arriving from East (Estacionamento ~100 m) -->
+    <g transform="translate(432, 344)">
+      <text x="0" y="0">ESTACIONAMENTO (≈ 100 m)</text>
+      <path d="M 122,-4 L 138,-4 M 133,-8 L 138,-4 L 133,0" fill="none" stroke="#00AEEF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
   </g>
 
   <!-- Dynamic route badges positioned to match satellite photo (counter-clockwise from East) -->

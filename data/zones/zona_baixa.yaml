@@ -19,7 +19,12 @@ sectors:
     thecrag_id: null
     map_svg: assets/maps/zona_baixa/bloco_muro_de_pedra.svg
     map_layout: full_width
-    map_caption: Planta esquemática do Bloco Muro de Pedra (piloto SVG vinculado automaticamente).
+    map_caption: Planta esquemática do Bloco Muro de Pedra (alinhada ao Norte).
+    geo:
+      parking_gps: [-5.9000397950580785, -37.274129397124156]
+      bounds:
+        nw: [-5.900068519513217, -37.27520470574922]
+        se: [-5.900165901522238, -37.27499214068892]
     routes:
       - id: zb-muro-de-berlim
         name: Muro de Berlim

@@ -1,0 +1,518 @@
+# Declarative photo & media catalog for Serra do Cuó.
+# Binary files live in fig/ (DVC); metadata, credits, and gallery flags live here (Git).
+# Kind values: cover | action | topo_base | map_raster
+
+default_photographers:
+  - Acervo Brito
+  - CuóRockTrip2026
+  - Thibor
+  - Lu
+
+media:
+  - id: book-cover-front
+    file: book_cover_front.jpg
+    kind: cover
+    zone: global
+    sector: null
+    title: Capa do Guia da Serra do Cuó
+    routes: []
+    photographer: Acervo Brito
+    year: 2026
+    permission: community_guide
+    publish_pdf: true
+    publish_site: true
+    thecrag_uploaded: false
+
+  - id: mapa-zonas-setores-left
+    file: mapa_zonas_setores_left.jpg
+    kind: map_raster
+    zone: global
+    sector: null
+    title: Mapa geral de zonas e setores (lado esquerdo)
+    routes: []
+    photographer: Lu
+    year: 2026
+    permission: community_guide
+    publish_pdf: true
+    publish_site: true
+    thecrag_uploaded: false
+
+  - id: mapa-zonas-setores-right
+    file: mapa_zonas_setores_right.jpg
+    kind: map_raster
+    zone: global
+    sector: null
+    title: Mapa geral de zonas e setores (lado direito)
+    routes: []
+    photographer: Lu
+    year: 2026
+    permission: community_guide
+    publish_pdf: true
+    publish_site: true
+    thecrag_uploaded: false
+
+  - id: zona-baixa-cover
+    file: zona_baixa_cover.jpg
+    kind: cover
+    zone: zona_baixa
+    sector: null
+    title: Zona Baixa — vista geral
+    routes: []
+    photographer: Acervo Brito
+    year: 2026
+    permission: community_guide
+    publish_pdf: true
+    publish_site: true
+    thecrag_uploaded: false
+
+  - id: zona-baixa-map-muro
+    file: zona_baixa_map_muro.jpg
+    kind: map_raster
+    zone: zona_baixa
+    sector: bloco-muro-de-pedra
+    title: Bloco Muro de Pedra — mapa fotográfico
+    routes: []
+    photographer: Lu
+    year: 2026
+    permission: community_guide
+    publish_pdf: true
+    publish_site: true
+    thecrag_uploaded: false
+
+  - id: zona-baixa-topo-muro
+    file: zona_baixa_topo_muro.jpg
+    kind: topo_base
+    zone: zona_baixa
+    sector: bloco-muro-de-pedra
+    title: Bloco Muro de Pedra — foto-base de topo
+    routes:
+      - zb-muro-de-berlim
+      - zb-o-cigano
+      - zb-falcao-acaua
+      - zb-jararaca
+      - zb-alemanha-ocidental
+    photographer: Acervo Brito
+    year: 2026
+    permission: community_guide
+    publish_pdf: true
+    publish_site: true
+    thecrag_uploaded: false
+
+  - id: bloco-do-machado
+    file: b_machado.jpg
+    kind: cover
+    zone: zona_baixa
+    sector: bloco-do-machado
+    title: Bloco do Machado — Face Sul
+    routes: []
+    photographer: Lu
+    year: 2026
+    permission: community_guide
+    publish_pdf: true
+    publish_site: true
+    thecrag_uploaded: false
+
+  - id: paraiso-cover
+    file: paraiso_cover.jpg
+    kind: cover
+    zone: paraiso
+    sector: null
+    title: Zona do Paraíso — vista geral
+    routes: []
+    photographer: Acervo Brito
+    year: 2026
+    permission: community_guide
+    publish_pdf: true
+    publish_site: true
+    thecrag_uploaded: false
+
+  - id: paraiso-map-sectors
+    file: paraiso_map_sectors.jpg
+    kind: map_raster
+    zone: paraiso
+    sector: null
+    title: Visão geral dos setores do Paraíso
+    routes: []
+    photographer: Lu
+    year: 2026
+    permission: community_guide
+    publish_pdf: true
+    publish_site: true
+    thecrag_uploaded: false
+
+  - id: paraiso-topo-macambira
+    file: paraiso_topo_macambira.png
+    kind: topo_base
+    zone: paraiso
+    sector: bloco-da-macambira
+    title: Bloco da Macambira — topo
+    routes:
+      - pa-sem-corda-ninguem-escala
+      - pa-esqueci-a-parada
+    photographer: Acervo Brito
+    year: 2026
+    permission: community_guide
+    publish_pdf: true
+    publish_site: true
+    thecrag_uploaded: false
+
+  - id: paraiso-topo-portal-3
+    file: paraiso_topo_portal_3.png
+    kind: action
+    zone: paraiso
+    sector: bloco-do-portal
+    title: Brito na via Treine, seu puto
+    routes:
+      - pa-treine-seu-puto
+    photographer: Acervo Brito
+    year: 2026
+    permission: community_guide
+    publish_pdf: true
+    publish_site: true
+    thecrag_uploaded: false
+
+  - id: paraiso-topo-portal
+    file: paraiso_topo_portal.jpg
+    kind: topo_base
+    zone: paraiso
+    sector: bloco-do-portal
+    title: Bloco do Portal — topo
+    routes: []
+    photographer: Acervo Brito
+    year: 2026
+    permission: community_guide
+    publish_pdf: true
+    publish_site: true
+    thecrag_uploaded: false
+
+  - id: paraiso-topo-bloco
+    file: paraiso_topo_bloco.png
+    kind: topo_base
+    zone: paraiso
+    sector: bloco-do-paraiso
+    title: Bloco do Paraíso — Face Oeste
+    routes:
+      - pa-ninho-do-rouxinol
+      - pa-a-furia
+    photographer: Acervo Brito
+    year: 2026
+    permission: community_guide
+    publish_pdf: true
+    publish_site: true
+    thecrag_uploaded: false
+
+  - id: paraiso-act-fenda
+    file: paraiso_act_fenda.jpg
+    kind: action
+    zone: paraiso
+    sector: bloco-da-fenda-linda
+    title: Escalada na via Fenda Linda
+    routes:
+      - pa-fenda-linda
+    photographer: Acervo Brito
+    year: 2026
+    permission: community_guide
+    publish_pdf: true
+    publish_site: true
+    thecrag_uploaded: false
+
+  - id: paraiso-topo-fenda
+    file: paraiso_topo_fenda.jpg
+    kind: topo_base
+    zone: paraiso
+    sector: bloco-da-fenda-linda
+    title: Bloco da Fenda Linda — topo
+    routes: []
+    photographer: Acervo Brito
+    year: 2026
+    permission: community_guide
+    publish_pdf: true
+    publish_site: true
+    thecrag_uploaded: false
+
+  - id: paraiso-topo-gameleira
+    file: paraiso_topo_gameleira.jpg
+    kind: topo_base
+    zone: paraiso
+    sector: bloco-da-gameleira
+    title: Bloco da Gameleira — topo
+    routes: []
+    photographer: Acervo Brito
+    year: 2026
+    permission: community_guide
+    publish_pdf: true
+    publish_site: true
+    thecrag_uploaded: false
+
+  - id: paraiso-map-gameleira
+    file: paraiso_map_gameleira.jpg
+    kind: map_raster
+    zone: paraiso
+    sector: bloco-da-gameleira
+    title: Bloco da Gameleira — mapa
+    routes: []
+    photographer: Lu
+    year: 2026
+    permission: community_guide
+    publish_pdf: true
+    publish_site: true
+    thecrag_uploaded: false
+
+  - id: paraiso-map-gruta
+    file: paraiso_map_gruta.jpg
+    kind: map_raster
+    zone: paraiso
+    sector: bloco-da-gruta
+    title: Blocos da Gameleira, Gruta e Paredão Majestoso
+    routes: []
+    photographer: Lu
+    year: 2026
+    permission: community_guide
+    publish_pdf: true
+    publish_site: true
+    thecrag_uploaded: false
+
+  - id: paraiso-cover-gruta
+    file: paraiso_cover_gruta.jpg
+    kind: cover
+    zone: paraiso
+    sector: bloco-da-gruta
+    title: Bloco da Gruta
+    routes: []
+    photographer: Acervo Brito
+    year: 2026
+    permission: community_guide
+    publish_pdf: true
+    publish_site: true
+    thecrag_uploaded: false
+
+  - id: paraiso-topo-majestoso
+    file: paraiso_topo_majestoso.jpg
+    kind: topo_base
+    zone: paraiso
+    sector: paredao-majestoso
+    title: Paredão Majestoso — topo
+    routes:
+      - pa-mae-natureza
+      - pa-o-ataque-da-caranguejeira
+      - pa-aguia-no-ninho
+    photographer: Acervo Brito
+    year: 2026
+    permission: community_guide
+    publish_pdf: true
+    publish_site: true
+    thecrag_uploaded: false
+
+  - id: falesias-cover
+    file: falesias_cover.jpg
+    kind: cover
+    zone: falesias
+    sector: null
+    title: Falésias — vista geral
+    routes: []
+    photographer: Lu
+    year: 2026
+    permission: community_guide
+    publish_pdf: true
+    publish_site: true
+    thecrag_uploaded: false
+
+  - id: catedral-cover
+    file: catedral_cover.jpg
+    kind: cover
+    zone: catedral
+    sector: null
+    title: Zona da Catedral — vista geral
+    routes: []
+    photographer: CuóRockTrip2026
+    year: 2026
+    permission: community_guide
+    publish_pdf: true
+    publish_site: true
+    thecrag_uploaded: false
+
+  - id: catedral-topo-batcaverna
+    file: catedral_topo_batcaverna.jpg
+    kind: topo_base
+    zone: catedral
+    sector: bat-caverna
+    title: Bat Caverna — vista do Norte
+    routes: []
+    photographer: CuóRockTrip2026
+    year: 2026
+    permission: community_guide
+    publish_pdf: true
+    publish_site: true
+    thecrag_uploaded: false
+
+  - id: catedral-topo-batcaverna-direita
+    file: catedral_topo_batcaverna_direita.jpg
+    kind: topo_base
+    zone: catedral
+    sector: bat-caverna
+    title: Parede direita da Bat Caverna
+    routes: []
+    photographer: CuóRockTrip2026
+    year: 2026
+    permission: community_guide
+    publish_pdf: true
+    publish_site: true
+    thecrag_uploaded: false
+
+  - id: catedral-cover-batcaverna
+    file: catedral_cover_batcaverna.jpg
+    kind: cover
+    zone: catedral
+    sector: face-leste-blocoes-da-catedral
+    title: Face Leste — Blocões da Catedral
+    routes: []
+    photographer: CuóRockTrip2026
+    year: 2026
+    permission: community_guide
+    publish_pdf: true
+    publish_site: true
+    thecrag_uploaded: false
+
+  - id: catedral-map-complexo
+    file: catedral_map_complexo.jpg
+    kind: map_raster
+    zone: catedral
+    sector: corredor-das-pedras
+    title: Complexo dos Blocões da Catedral — vista aérea
+    routes: []
+    photographer: Lu
+    year: 2026
+    permission: community_guide
+    publish_pdf: true
+    publish_site: true
+    thecrag_uploaded: false
+
+  - id: catedral-topo-mansao-gordon
+    file: catedral_topo_mansao_gordon.jpg
+    kind: topo_base
+    zone: catedral
+    sector: mansao-wayne
+    title: Mansão Wayne — via Comissário Gordon
+    routes:
+      - ca-comissario-gordon
+    photographer: CuóRockTrip2026
+    year: 2026
+    permission: community_guide
+    publish_pdf: true
+    publish_site: true
+    thecrag_uploaded: false
+
+  - id: catedral-topo-mansao-gota
+    file: catedral_topo_mansao_gota.jpg
+    kind: topo_base
+    zone: catedral
+    sector: mansao-wayne
+    title: Mansão Wayne — via Gota Serena
+    routes:
+      - ca-gota-serena
+    photographer: CuóRockTrip2026
+    year: 2026
+    permission: community_guide
+    publish_pdf: true
+    publish_site: true
+    thecrag_uploaded: false
+
+  - id: catedral-topo-rupestre-aperta
+    file: catedral_topo_rupestre_aperta.jpg
+    kind: topo_base
+    zone: catedral
+    sector: rupestres
+    title: Setor Rupestre — via Aperta com Carinho
+    routes:
+      - ca-aperta-com-carinho
+    photographer: Thibor
+    year: 2026
+    permission: community_guide
+    publish_pdf: true
+    publish_site: true
+    thecrag_uploaded: false
+
+  - id: catedral-cover-rupestre
+    file: catedral_cover_rupestre.jpeg
+    kind: cover
+    zone: catedral
+    sector: rupestres
+    title: Vista de entrada do setor Rupestre
+    routes: []
+    photographer: Thibor
+    year: 2026
+    permission: community_guide
+    publish_pdf: true
+    publish_site: true
+    thecrag_uploaded: false
+
+  - id: catedral-map-vale
+    file: catedral_map_vale.jpg
+    kind: map_raster
+    zone: catedral
+    sector: vale-perdido
+    title: Catedral — Vale Perdido
+    routes: []
+    photographer: Lu
+    year: 2026
+    permission: community_guide
+    publish_pdf: true
+    publish_site: true
+    thecrag_uploaded: false
+
+  - id: talhado-act-boca-torta
+    file: talhado_act_boca_torta.jpg
+    kind: action
+    zone: talhado_dos_americanos
+    sector: setor-da-entrada
+    title: Conquista da via Boca Torta
+    routes:
+      - ta-boca-torta
+    photographer: Acervo Brito
+    year: 2026
+    permission: community_guide
+    publish_pdf: true
+    publish_site: true
+    thecrag_uploaded: false
+
+  - id: cover-catedral-rupestre-archive
+    file: cover_catedral_rupestre.jpg
+    kind: cover
+    zone: catedral
+    sector: rupestres
+    title: Setor Rupestre (foto alternativa do acervo)
+    routes: []
+    photographer: Thibor
+    year: 2026
+    permission: community_guide
+    publish_pdf: false
+    publish_site: true
+    thecrag_uploaded: false
+
+  - id: mansao-wayne-archive
+    file: mansao_wayne.jpg
+    kind: action
+    zone: catedral
+    sector: mansao-wayne
+    title: Mansão Wayne (acervo)
+    routes: []
+    photographer: CuóRockTrip2026
+    year: 2026
+    permission: community_guide
+    publish_pdf: false
+    publish_site: true
+    thecrag_uploaded: false
+
+  - id: rupestre-topo-archive
+    file: rupestre-topo.jpg
+    kind: topo_base
+    zone: catedral
+    sector: rupestres
+    title: Setor Rupestre — topo do acervo
+    routes: []
+    photographer: Thibor
+    year: 2026
+    permission: community_guide
+    publish_pdf: false
+    publish_site: true
+    thecrag_uploaded: false

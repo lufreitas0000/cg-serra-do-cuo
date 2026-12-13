@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440" width="600" height="440">
+  <rect width="600" height="440" fill="#FFFFFF"/>
+
+  <!-- North Arrow (all sector maps aligned North-up) -->
+  <g id="north_arrow" transform="translate(46, 52)">
+    <circle cx="0" cy="0" r="18" fill="none" stroke="#231F20" stroke-width="1.5"/>
+    <path d="M 0,-13 L 6,7 L 0,2 L -6,7 Z" fill="#231F20"/>
+    <text x="0" y="-22" text-anchor="middle" font-family="Barlow Condensed, sans-serif" font-weight="700" font-size="13" fill="#231F20">N</text>
+  </g>
+
+  <!-- Trees & vegetation (approximate around boulder from satellite) -->
+  <g id="vegetation" fill="#A3D39C" opacity="0.85">
+    <circle cx="155" cy="95" r="22"/>
+    <circle cx="178" cy="84" r="16"/>
+    <circle cx="242" cy="76" r="18"/>
+    <circle cx="495" cy="65" r="20"/>
+    <circle cx="528" cy="112" r="18"/>
+    <circle cx="72" cy="245" r="20"/>
+    <circle cx="488" cy="362" r="22"/>
+    <circle cx="512" cy="348" r="16"/>
+  </g>
+
+  <!-- Approach trails -->
+  <g id="trails" fill="none" stroke-linecap="round">
+    <!-- Sector loop trail around boulder -->
+    <path d="M 520,255 C 530,210 520,135 462,88 C 390,48 265,68 170,122 C 95,165 62,225 78,288 C 98,358 188,392 292,380 C 392,368 485,318 520,255 Z"
+          stroke="#6BBF59" stroke-width="2" stroke-dasharray="6,6"/>
+    <!-- Main approach trail arriving from Parking (East, ~100 m) -->
+    <path d="M 465,332 C 505,316 540,295 578,278"
+          stroke="#00AEEF" stroke-width="3" stroke-dasharray="10,8"/>
+  </g>
+
+  <!-- Boulder contour (aligned North-up matching satellite image) -->
+  <path id="wall_contour"
+        d="M 108,248 C 102,202 128,158 192,132 C 258,106 322,74 378,70 C 432,68 488,108 498,170 C 506,222 496,262 460,295 C 415,332 332,356 248,364 C 175,370 122,332 108,248 Z"
+        fill="#F6F5F1" stroke="#231F20" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- Labels (above contour) -->
+  <g id="labels" font-family="Barlow Condensed, sans-serif" font-size="13" fill="#4A4A4A">
+    <text x="298" y="224" text-anchor="middle" font-size="18" font-weight="700" fill="#231F20">BLOCO MURO DE PEDRA</text>
+    <!-- Approach trail label arriving from East (Estacionamento ~100 m) -->
+    <g transform="translate(432, 344)">
+      <text x="0" y="0">ESTACIONAMENTO (≈ 100 m)</text>
+      <path d="M 122,-4 L 138,-4 M 133,-8 L 138,-4 L 133,0" fill="none" stroke="#00AEEF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <!-- Dynamic route badges positioned to match satellite photo (counter-clockwise from East) -->
+  <g id="route_badges" font-family="Barlow Condensed, sans-serif" font-weight="700" font-size="13" text-anchor="middle" dominant-baseline="central">
+    <!-- East face (right) -->
+    <g id="badge__zb-muro-de-berlim" transform="translate(520, 232)"><rect x="-12" y="-11" width="24" height="22" fill="#888"/><text x="0" y="1" fill="#FFF">?</text></g>
+    <g id="badge__zb-alemanha-oriental" transform="translate(518, 194)"><rect x="-12" y="-11" width="24" height="22" fill="#888"/><text x="0" y="1" fill="#FFF">?</text></g>
+    <!-- Northeast curve -->
+    <g id="badge__zb-capitao-gondim" transform="translate(506, 154)"><rect x="-12" y="-11" width="24" height="22" fill="#888"/><text x="0" y="1" fill="#FFF">?</text></g>
+    <g id="badge__zb-lista-negra" transform="translate(490, 118)"><rect x="-12" y="-11" width="24" height="22" fill="#888"/><text x="0" y="1" fill="#FFF">?</text></g>
+    <g id="badge__zb-a-cigana" transform="translate(460, 82)"><rect x="-12" y="-11" width="24" height="22" fill="#888"/><text x="0" y="1" fill="#FFF">?</text></g>
+    <!-- North face (top) -->
+    <g id="badge__zb-tapuia" transform="translate(302, 86)"><rect x="-12" y="-11" width="24" height="22" fill="#888"/><text x="0" y="1" fill="#FFF">?</text></g>
+    <g id="badge__zb-muralha-da-china" transform="translate(272, 92)"><rect x="-12" y="-11" width="24" height="22" fill="#888"/><text x="0" y="1" fill="#FFF">?</text></g>
+    <!-- West tip (left) -->
+    <g id="badge__zb-o-cigano" transform="translate(92, 248)"><rect x="-12" y="-11" width="24" height="22" fill="#888"/><text x="0" y="1" fill="#FFF">?</text></g>
+    <!-- South-Southwest shadow face (bottom-left to bottom) -->
+    <g id="badge__zb-falcao-acaua" transform="translate(132, 336)"><rect x="-12" y="-11" width="24" height="22" fill="#888"/><text x="0" y="1" fill="#FFF">?</text></g>
+    <g id="badge__zb-jararaca" transform="translate(162, 356)"><rect x="-12" y="-11" width="24" height="22" fill="#888"/><text x="0" y="1" fill="#FFF">?</text></g>
+    <g id="badge__zb-potiguar" transform="translate(242, 376)"><rect x="-12" y="-11" width="24" height="22" fill="#888"/><text x="0" y="1" fill="#FFF">?</text></g>
+    <!-- Southeast face (bottom-right back up toward #1) -->
+    <g id="badge__zb-pedra-de-responsa" transform="translate(362, 344)"><rect x="-12" y="-11" width="24" height="22" fill="#888"/><text x="0" y="1" fill="#FFF">?</text></g>
+    <g id="badge__zb-pressao" transform="translate(428, 314)"><rect x="-12" y="-11" width="24" height="22" fill="#888"/><text x="0" y="1" fill="#FFF">?</text></g>
+    <g id="badge__zb-alemanha-ocidental" transform="translate(486, 276)"><rect x="-12" y="-11" width="24" height="22" fill="#888"/><text x="0" y="1" fill="#FFF">?</text></g>
+    <g id="badge__zb-queda-do-muro" transform="translate(508, 258)"><rect x="-12" y="-11" width="24" height="22" fill="#888"/><text x="0" y="1" fill="#FFF">?</text></g>
+  </g>
+</svg>

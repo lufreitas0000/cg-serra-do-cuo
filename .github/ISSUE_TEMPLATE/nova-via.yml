@@ -1,0 +1,64 @@
+name: "Nova via"
+description: "Registrar uma via recém-conquistada ou ausente no guia (otimizado para celular/iPad)."
+title: "[Nova via] "
+labels: ["nova-via"]
+body:
+  - type: dropdown
+    id: zona
+    attributes:
+      label: Zona
+      options:
+        - Zona Baixa
+        - Paraíso
+        - Falésias
+        - Catedral
+        - Talhado dos Americanos
+        - Nova zona
+    validations:
+      required: true
+  - type: input
+    id: setor
+    attributes:
+      label: Setor
+      placeholder: "Ex.: Bloco Muro de Pedra"
+    validations:
+      required: true
+  - type: input
+    id: nome
+    attributes:
+      label: Nome da via
+      placeholder: "Ex.: Nova Via do Cuó"
+    validations:
+      required: true
+  - type: input
+    id: grau
+    attributes:
+      label: Grau brasileiro
+      placeholder: "Ex.: VI, VIsup, VIIa, Proj"
+    validations:
+      required: true
+  - type: input
+    id: comprimento
+    attributes:
+      label: Comprimento
+      placeholder: "Ex.: 15m (ou deixe em branco se desconhecido)"
+  - type: input
+    id: protecao
+    attributes:
+      label: Proteção (chapas + parada / móvel)
+      placeholder: "Ex.: 6+2, Móvel, Mista"
+  - type: input
+    id: conquistadores
+    attributes:
+      label: Conquistadores e data
+      placeholder: "Ex.: Fulano e Beltrano (12/2026)"
+  - type: input
+    id: posicao
+    attributes:
+      label: Posição relativa no setor (para o mapa)
+      placeholder: "Ex.: Entre Lista Negra e A Cigana"
+  - type: textarea
+    id: observacoes
+    attributes:
+      label: Observações, beta e foto (arraste ou anexe da câmera)
+      placeholder: "Dicas de saída, equipamento móvel, link do TheCrag ou foto da parede."

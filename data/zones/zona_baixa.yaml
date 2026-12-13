@@ -14,6 +14,7 @@ clearpage_after_intro: true
 
 sectors:
   - id: bloco-muro-de-pedra
+    uid: "3c43147b"
     name: Bloco Muro de Pedra
     accent_color: guide_purple
     thecrag_id: null
@@ -27,6 +28,7 @@ sectors:
         se: [-5.900165901522238, -37.27499214068892]
     routes:
       - id: zb-muro-de-berlim
+        uid: "91f83373"
         name: Muro de Berlim
         grade: IV
         length: 15m
@@ -36,6 +38,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: zb-alemanha-oriental
+        uid: "d6beb2e0"
         name: Alemanha Oriental
         grade: IVsup
         length: "#m"
@@ -45,6 +48,7 @@ sectors:
         obs: Parada compartilhada com Muro de Berlim
         thecrag_id: null
       - id: zb-capitao-gondim
+        uid: "df58d8c6"
         name: Capitão Gondim
         grade: VIsup
         length: "#m"
@@ -54,6 +58,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: zb-lista-negra
+        uid: "213a72f2"
         name: Lista Negra
         grade: VIsup
         length: "#m"
@@ -63,6 +68,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: zb-a-cigana
+        uid: "5680ed61"
         name: A Cigana
         grade: VIsup
         length: "#m"
@@ -72,6 +78,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: zb-tapuia
+        uid: "1413a972"
         name: Tapuia
         grade: VIsup
         length: "#m"
@@ -81,6 +88,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: zb-muralha-da-china
+        uid: "1ebee18e"
         name: Muralha da China
         grade: VIsup
         length: "#m"
@@ -90,6 +98,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: zb-o-cigano
+        uid: "568b6d8a"
         name: O Cigano
         grade: VIIa
         length: "#m"
@@ -99,6 +108,7 @@ sectors:
         obs: Saida em movimento dinâmico, segue linha de buracos com agarras em ambos os lados.
         thecrag_id: null
       - id: zb-falcao-acaua
+        uid: "11520f93"
         name: Falcão Acauã
         grade: VIIb
         length: "#m"
@@ -108,6 +118,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: zb-jararaca
+        uid: "36c6706b"
         name: Jararaca
         grade: VIIc
         length: "#m"
@@ -117,6 +128,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: zb-potiguar
+        uid: "d059b343"
         name: Potiguar
         grade: "VIIc?"
         length: "#m"
@@ -126,6 +138,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: zb-pedra-de-responsa
+        uid: "ee55be44"
         name: Pedra de Responsa
         grade: VI
         length: "#m"
@@ -135,6 +148,7 @@ sectors:
         obs: "Início em um V0 em regletes. A segunda metade não é de graça."
         thecrag_id: null
       - id: zb-pressao
+        uid: "c9918b83"
         name: Pressão
         grade: VIIa
         length: "#m"
@@ -144,6 +158,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: zb-alemanha-ocidental
+        uid: "3e99fca3"
         name: Alemanha Ocidental
         grade: VIIb
         length: "#m"
@@ -153,6 +168,7 @@ sectors:
         obs: Inicio em um V3 delicado. Seguindo por agarras nos dois lados da aresta.
         thecrag_id: null
       - id: zb-queda-do-muro
+        uid: "e61d9684"
         name: Queda do Muro
         grade: VIsup
         length: "#m"
@@ -170,6 +186,7 @@ sectors:
         caption: Bloco Muro de Pedra — foto-topo com badges e legenda sincronizados automaticamente.
 
   - id: bloco-do-machado
+    uid: "09ee6752"
     name: Bloco do Machado
     accent_color: guide_green
     thecrag_id: null

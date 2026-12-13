@@ -11,6 +11,7 @@ clearpage_after_intro: true
 
 sectors:
   - id: setor-da-entrada
+    uid: "94a5caa1"
     name: Setor da Entrada
     accent_color: guide_cyan
     thecrag_id: null
@@ -19,6 +20,7 @@ sectors:
       caption: Conquista Boca Torta.
     routes:
       - id: ta-free-solo
+        uid: "0f03cb6e"
         name: Free Solo
         grade: IIsup
         length: "#m"
@@ -28,6 +30,7 @@ sectors:
         obs: Free solo
         thecrag_id: null
       - id: ta-via-do-bloco
+        uid: "6797c6aa"
         name: Via do Bloco
         grade: Proj
         length: "#m"
@@ -37,6 +40,7 @@ sectors:
         obs: Nome/grau não confirmados
         thecrag_id: null
       - id: ta-boca-torta
+        uid: "f056880b"
         name: Boca Torta
         grade: VI
         length: "#m"
@@ -46,6 +50,7 @@ sectors:
         obs: Primeira via esportiva do Cuó
         thecrag_id: null
       - id: ta-fenda-das-irmas
+        uid: "ba1a9484"
         name: Fenda das Irmãs
         grade: V
         length: "#m"
@@ -55,6 +60,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: ta-fendona
+        uid: "6db3089b"
         name: Fendona
         grade: V
         length: "#m"
@@ -66,12 +72,14 @@ sectors:
     clearpage_after: true
 
   - id: parte-alta
+    uid: "3e2e5729"
     name: Parte Alta
     accent_color: guide_green
     thecrag_id: null
     intro_single: Fica na face leste, caracterizada por trechos negativos e vias mais exigentes.
     routes:
       - id: ta-inacabada
+        uid: "662491c3"
         name: Inacabada
         grade: Proj
         length: "#m"
@@ -81,6 +89,7 @@ sectors:
         obs: Via inacabada
         thecrag_id: null
       - id: ta-du-cuoralho
+        uid: "ffd25385"
         name: Du CuóRalho
         grade: VIIa
         length: "#m"
@@ -90,6 +99,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: ta-o-ronco
+        uid: "0e2867bc"
         name: O Ronco
         grade: VIsup
         length: "#m"
@@ -99,6 +109,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: ta-mr-ozzy
+        uid: "4f1063b9"
         name: Mr. Ozzy
         grade: V
         length: "#m"
@@ -108,6 +119,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: ta-cuoralina
+        uid: "7d2f77f3"
         name: CuóRalina
         grade: Vsup
         length: "#m"
@@ -117,6 +129,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: ta-bicho-pau
+        uid: "ee88659f"
         name: Bicho Pau
         grade: VIsup
         length: "#m"
@@ -126,6 +139,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: ta-alucicrazy
+        uid: "70df4194"
         name: Alucicrazy
         grade: VIIb
         length: "#m"
@@ -135,6 +149,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: ta-nona-sinfonia
+        uid: "669d1901"
         name: Nona Sinfonia
         grade: "VIII?"
         length: "#m"
@@ -144,6 +159,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: ta-aryado
+        uid: "51476d72"
         name: Aryado
         grade: "VIII?"
         length: "#m"
@@ -155,11 +171,13 @@ sectors:
     clearpage_after: true
 
   - id: setor-arvore-da-vida
+    uid: "ca3144a3"
     name: Setor Árvore da Vida
     accent_color: guide_yellow
     thecrag_id: null
     routes:
       - id: ta-ladrao-de-fa
+        uid: "9ac18634"
         name: Ladrão de F.A.
         grade: VI
         length: "#m"
@@ -169,6 +187,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: ta-arvore-da-vida
+        uid: "535f5ba3"
         name: Árvore da vida
         grade: IVsup
         length: "#m"
@@ -178,6 +197,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: ta-todos-por-um
+        uid: "d5196554"
         name: Todos por um
         grade: Vsup
         length: "#m"
@@ -187,6 +207,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: ta-faltou-cuo
+        uid: "fb0b798e"
         name: Faltou Cuó
         grade: V
         length: "#m"
@@ -196,6 +217,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: ta-sao-longuinho-e-foda
+        uid: "778af06b"
         name: São Longuinho é foda
         grade: V
         length: "#m"
@@ -207,11 +229,13 @@ sectors:
     clearpage_after: true
 
   - id: ceisao
+    uid: "38e9445b"
     name: Ceisão
     accent_color: guide_orange
     thecrag_id: null
     routes:
       - id: ta-ceisao
+        uid: "f3b85a23"
         name: Ceisão
         grade: VIsup
         length: "#m"
@@ -221,6 +245,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: ta-olho-gordo
+        uid: "cc42acc6"
         name: Olho gordo
         grade: V
         length: "#m"
@@ -230,6 +255,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: ta-jacaronte
+        uid: "7d32b735"
         name: Jacaronte
         grade: V
         length: "#m"
@@ -239,6 +265,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: ta-chamine-blackout
+        uid: "a383c1cc"
         name: Chaminé blackout
         grade: IIsup
         length: "#m"

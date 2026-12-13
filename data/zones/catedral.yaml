@@ -24,6 +24,7 @@ clearpage_after_intro: true
 
 sectors:
   - id: bat-caverna
+    uid: "6c503c7a"
     name: Bat Caverna
     accent_color: guide_cyan
     thecrag_id: null
@@ -39,6 +40,7 @@ sectors:
       Ilusão, a mais à direita do setor.
     routes:
       - id: ca-bat-chamine
+        uid: "a6493c5f"
         name: Bat Chaminé
         grade: IVsup
         length: 10m
@@ -48,6 +50,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: ca-coringa
+        uid: "b68d66bf"
         name: Coringa
         grade: V
         length: "#m"
@@ -57,6 +60,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: ca-robin
+        uid: "06c81484"
         name: Robin
         grade: V
         length: "#m"
@@ -66,6 +70,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: ca-pinguim
+        uid: "0820d19c"
         name: Pinguim
         grade: Vsup
         length: "#m"
@@ -75,6 +80,7 @@ sectors:
         obs: Mesma parada da Robin
         thecrag_id: null
       - id: ca-charada
+        uid: "5bd88c0a"
         name: Charada
         grade: Vsup
         length: "#m"
@@ -84,6 +90,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: ca-batmovel
+        uid: "4979017f"
         name: BatMóvel
         grade: IVsup
         length: "#m"
@@ -93,6 +100,7 @@ sectors:
         obs: Fenda
         thecrag_id: null
       - id: ca-hera-venenosa
+        uid: "54c5a8f3"
         name: Hera Venenosa
         grade: V
         length: "#m"
@@ -102,6 +110,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: ca-madame-duarte
+        uid: "25f100ab"
         name: Madame Duarte
         grade: IV
         length: "#m"
@@ -111,6 +120,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: ca-madame-brito
+        uid: "54fa0c0d"
         name: Madame Brito
         grade: IV
         length: "#m"
@@ -120,6 +130,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: ca-doce-ilusao
+        uid: "babe67e1"
         name: Doce Ilusão
         grade: IVsup
         length: "#m"
@@ -129,6 +140,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: ca-gotham-city
+        uid: "43e4bb5a"
         name: Gotham City
         grade: VIIa
         length: "#m"
@@ -138,6 +150,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: ca-rapadura-quebra-pedra
+        uid: "41292a50"
         name: Rapadura-Quebra-Pedra
         grade: Vsup
         length: "#m"
@@ -147,6 +160,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: ca-canto-do-acaua
+        uid: "a1a0441e"
         name: Canto do Acauã
         grade: IV
         length: 30m
@@ -165,6 +179,7 @@ sectors:
     clearpage_after: true
 
   - id: face-leste-blocoes-da-catedral
+    uid: "227c1ee3"
     name: Face Leste - Blocões da Catedral
     accent_color: guide_green
     thecrag_id: null
@@ -184,6 +199,7 @@ sectors:
     clearpage_after: true
 
   - id: corredor-das-pedras
+    uid: "8d59f700"
     name: Corredor das Pedras
     accent_color: guide_green
     thecrag_id: null
@@ -197,6 +213,7 @@ sectors:
       Está direcionado ao norte e sem cobertura de árvore, fica no sol durante o inverno. Ainda assim, a parede esquerda (Corredor das 11) permanece na sombra no inicio da manhã, e a parede da direita está na sombra à tarde.
     routes:
       - id: ca-corredor-das-11
+        uid: "171bde21"
         name: Corredor das 11
         grade: VI
         length: "#m"
@@ -206,6 +223,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: ca-a-flauta
+        uid: "41ede65f"
         name: A Flauta
         grade: V
         length: "#m"
@@ -215,6 +233,7 @@ sectors:
         obs: Móvel
         thecrag_id: null
       - id: ca-serenidade
+        uid: "50183093"
         name: Serenidade
         grade: V
         length: "#m"
@@ -224,6 +243,7 @@ sectors:
         obs: Móvel
         thecrag_id: null
       - id: ca-cuo-e-foda
+        uid: "6b54d708"
         name: Cuó é foda
         grade: IVsup
         length: "20m?"
@@ -241,6 +261,7 @@ sectors:
           Wayne, L-Leste, BC-Bat Caverna.
 
   - id: mansao-wayne
+    uid: "3a71a17b"
     name: Mansão Wayne
     accent_color: guide_yellow
     thecrag_id: null
@@ -254,6 +275,7 @@ sectors:
       mais plano contornando após o setor Rupestres.
     routes:
       - id: ca-bruce-wayne
+        uid: "9a0f5e23"
         name: Bruce Wayne
         grade: Proj
         length: "#m"
@@ -263,6 +285,7 @@ sectors:
         obs: "8?"
         thecrag_id: null
       - id: ca-alfred-o-mordomo
+        uid: "ebdb3ca9"
         name: Alfred, o mordomo
         grade: Proj
         length: "#m"
@@ -272,6 +295,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: ca-comissario-gordon
+        uid: "9e870e15"
         name: Comissário Gordon
         grade: VIIa
         length: 8m
@@ -281,6 +305,7 @@ sectors:
         obs: 'Crux de V0/V1 na saída. Via negativa com diversos agarrões para mão e calcanhar. \\ \CGObs início na altura da primeira costura.'
         thecrag_id: null
       - id: ca-gota-serena
+        uid: "c41b33b5"
         name: Gota Serena
         grade: VIIIa
         length: "#m"
@@ -298,6 +323,7 @@ sectors:
         caption: "Mansão Wayne, via `Gota Serena'"
 
   - id: rupestres
+    uid: "6cb6afc1"
     name: Rupestres
     accent_color: guide_orange
     thecrag_id: null
@@ -319,6 +345,7 @@ sectors:
         caption: "Setor Rupestre, via `Aperta com carinho'."
     routes:
       - id: ca-lado-b-lado-a
+        uid: "2f31b086"
         name: Lado B Lado A
         grade: "VII?"
         length: 18m
@@ -328,6 +355,7 @@ sectors:
         obs: 'Mista. \textbf{Lado B:} Inicio tecnico, toda fixa, opção de descida pelo bloco. \textbf{Lado A:} segue em móvel. Jogo completo 0.1 a 4.'
         thecrag_id: null
       - id: ca-la-dura-no-cuo
+        uid: "84a7777a"
         name: La Dura no Cuó
         grade: "VIII?"
         length: "25m?"
@@ -337,6 +365,7 @@ sectors:
         obs: "8b/c?"
         thecrag_id: null
       - id: ca-negativosa
+        uid: "d6f19f3f"
         name: Negativosa
         grade: VIIb
         length: 12m
@@ -346,6 +375,7 @@ sectors:
         obs: Um lance levemente negativo técnico com regletes. Requer bom posicionamento de corpo. Segue em agarras generosas até o final.
         thecrag_id: null
       - id: ca-aperta-com-carinho
+        uid: "a9c8a579"
         name: Aperta com Carinho
         grade: Vsup
         length: 12m
@@ -355,6 +385,7 @@ sectors:
         obs: Atenção na segunda costurada. Segue com varias agarras e muitas opções de descanso.
         thecrag_id: null
       - id: ca-caminho-rupestre
+        uid: "6aeff6ea"
         name: Caminho Rupestre
         grade: V
         length: "#m"
@@ -364,6 +395,7 @@ sectors:
         obs: 'Móvel .3 ao \#4'
         thecrag_id: null
       - id: ca-variante-diedro
+        uid: "76feacf0"
         name: Variante Diedro
         grade: V
         length: "#m"
@@ -373,6 +405,7 @@ sectors:
         obs: "Mesma parada que a ``Caminho Rupestre''. Segue na fenda do diedro à direita."
         thecrag_id: null
       - id: ca-movelandia
+        uid: "85ce0ec0"
         name: Movelandia
         grade: VI
         length: "#m"
@@ -382,6 +415,7 @@ sectors:
         obs: '\#.3 ao \#4'
         thecrag_id: null
       - id: ca-arvore-morta
+        uid: "26a455f8"
         name: Árvore morta
         grade: "VI?"
         length: "#m"
@@ -391,6 +425,7 @@ sectors:
         obs: '\#.3 ao \#4. \CGObs sem repetição.'
         thecrag_id: null
       - id: ca-fura-olho
+        uid: "17f216f6"
         name: Fura Olho
         grade: VI
         length: "#m"
@@ -400,6 +435,7 @@ sectors:
         obs: '\CGObs Proteções Pendentes (2+2). Saída em um batente raso. Rocha com fendas diagonais, segue com opções de agarras à esquerda.'
         thecrag_id: null
       - id: ca-equalizacao-perfeita
+        uid: "d0d4a32c"
         name: Equalização Perfeita
         grade: V
         length: "#m"
@@ -415,6 +451,7 @@ sectors:
     clearpage_after: true
 
   - id: vale-perdido
+    uid: "ad8a3ac7"
     name: Vale Perdido
     accent_color: guide_red
     thecrag_id: null
@@ -428,6 +465,7 @@ sectors:
       as faces, e as conquistas estão só começando.
     routes:
       - id: ca-cuozinho
+        uid: "d09fa253"
         name: Cuózinho
         grade: "3 IVsup"
         length: 50m
@@ -437,6 +475,7 @@ sectors:
         obs: '\#4, \#.75'
         thecrag_id: null
       - id: ca-eu-chego-la
+        uid: "b790220b"
         name: Eu chego lá
         grade: "VIII?"
         length: 15m
@@ -446,6 +485,7 @@ sectors:
         obs: '\CGObs sem repetições'
         thecrag_id: null
       - id: ca-murphy
+        uid: "90c741e7"
         name: Murphy
         grade: VIIb
         length: "#m"
@@ -455,6 +495,7 @@ sectors:
         obs: via recomendada
         thecrag_id: null
       - id: ca-som-da-laca
+        uid: "8785ac54"
         name: Som da Laca
         grade: VI
         length: "25m?"
@@ -464,6 +505,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: ca-sao-geraldo
+        uid: "13af81e8"
         name: São Geraldo
         grade: IV
         length: 20m
@@ -473,6 +515,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: ca-legalize-it
+        uid: "f754dc07"
         name: Legalize It
         grade: Vsup
         length: 25m
@@ -482,6 +525,7 @@ sectors:
         obs: via recomendada
         thecrag_id: null
       - id: ca-cuo-solitario
+        uid: "ec232287"
         name: Cuó Solitário
         grade: VI
         length: "#m"

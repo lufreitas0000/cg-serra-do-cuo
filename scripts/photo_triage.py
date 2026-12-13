@@ -260,7 +260,12 @@ def scan_source_photos(
     return photos
 
 
-def apply_triage(root: Path, triage_path: Path) -> dict[str, int]:
+def apply_triage(
+    root: Path,
+    triage_path: Path,
+    source_dir: Path,
+    only: str | None = None,
+) -> dict[str, int]:
     """Copy approved/map_ref photos with canonical names without touching originals."""
     items = load_triage_db(triage_path)
     manifest_path = root / "data" / "media_manifest.yaml"
@@ -271,7 +276,10 @@ def apply_triage(root: Path, triage_path: Path) -> dict[str, int]:
     copied_ref = 0
     for pid, rec in items.items():
         decision = rec.get("decision")
-        src = Path(rec["abs_path"])
+        if only and decision != only:
+            continue
+        rel = rec.get("rel_path")
+        src = (source_dir / rel) if rel else Path(rec.get("abs_path", ""))
         if not src.is_file():
             continue
         target_name = rec.get("target_name") or src.name
@@ -584,7 +592,6 @@ async function saveAndNext(){
   const payload = {
     id: p.id,
     rel_path: p.rel_path,
-    abs_path: p.abs_path,
     gps: p.gps,
     date: p.date,
     decision: CURRENT_DEC,
@@ -721,12 +728,13 @@ def main() -> None:
     parser.add_argument("--host", type=str, default="127.0.0.1")
     parser.add_argument("--port", type=int, default=8765)
     parser.add_argument("--apply", action="store_true", help="Copy approved/map_ref photos into repo/build without modifying originals.")
+    parser.add_argument("--only", choices=["publish", "map_ref"], default=None, help="Limit --apply to only publish or map_ref.")
     args = parser.parse_args()
     root = Path(__file__).resolve().parents[1]
     triage_path = root / "data" / "photo_triage.yaml"
 
     if args.apply:
-        res = apply_triage(root, triage_path)
+        res = apply_triage(root, triage_path, args.source, only=args.only)
         print(f"Applied triage: {res['publish_copied']} published to fig/, {res['map_ref_copied']} copied to build/geo/map_refs/.")
         return
 

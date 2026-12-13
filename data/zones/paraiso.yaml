@@ -21,6 +21,7 @@ clearpage_after_intro: true
 
 sectors:
   - id: bloco-da-macambira
+    uid: "447ed619"
     name: Bloco da Macambira
     accent_color: guide_red
     thecrag_id: null
@@ -36,6 +37,7 @@ sectors:
       caption: Bloco da Macambira
     routes:
       - id: pa-sem-corda-ninguem-escala
+        uid: "cc24a9ca"
         name: Sem corda Ninguém escala
         grade: IIIsup
         length: "#m"
@@ -45,6 +47,7 @@ sectors:
         obs: Móvel
         thecrag_id: null
       - id: pa-esqueci-a-parada
+        uid: "2f2383ac"
         name: Esqueci a parada
         grade: IV
         length: "#m"
@@ -56,6 +59,7 @@ sectors:
     clearpage_after: true
 
   - id: bloco-do-portal
+    uid: "a1b74d1c"
     name: Bloco do Portal
     accent_color: guide_purple
     thecrag_id: null
@@ -72,6 +76,7 @@ sectors:
       caption: "Brito na via `Treine, seu puto'"
     routes:
       - id: pa-o-algoro
+        uid: "a04917fb"
         name: O Algoro
         grade: VIIa
         length: "#m"
@@ -81,6 +86,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: pa-treine-seu-puto
+        uid: "b9614cf8"
         name: Treine, seu puto
         grade: VIsup
         length: "#m"
@@ -90,6 +96,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: pa-lucy-in-the-sky
+        uid: "696891a7"
         name: Lucy in the sky
         grade: V
         length: "#m"
@@ -99,6 +106,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: pa-cuo-na-mao
+        uid: "b616e92d"
         name: Cuó na mão
         grade: VIIIa
         length: 8m
@@ -108,6 +116,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: pa-no-cuo-dos-outros-e-refresco
+        uid: "c41b086c"
         name: No Cuó dos outros é refresco
         grade: VIsup
         length: "#m"
@@ -123,6 +132,7 @@ sectors:
     clearpage_after: true
 
   - id: bloco-do-paraiso
+    uid: "47c45e24"
     name: Bloco do Paraíso
     accent_color: guide_gray
     thecrag_id: null
@@ -138,6 +148,7 @@ sectors:
       caption: Face Oeste - Ninho do Rouxinol e A Fúria
     routes:
       - id: pa-ninho-do-rouxinol
+        uid: "add3d9f1"
         name: Ninho do Rouxinol
         grade: VI
         length: "#m"
@@ -147,6 +158,7 @@ sectors:
         obs: Face Oeste.
         thecrag_id: null
       - id: pa-a-furia
+        uid: "d3bc977a"
         name: A Fúria
         grade: VI
         length: "#m"
@@ -156,6 +168,7 @@ sectors:
         obs: Via com saida utilizando duas faces. Fúria até a segunda costura e um bom descanso. Segue em fenda de oposição.
         thecrag_id: null
       - id: pa-seg-tambem-conquista
+        uid: "3c3f9449"
         name: Seg também conquista
         grade: Vsup
         length: "#m"
@@ -165,6 +178,7 @@ sectors:
         obs: Face Norte
         thecrag_id: null
       - id: pa-mole-mesmo
+        uid: "f7978861"
         name: Mole mesmo
         grade: IIIsup
         length: "#m"
@@ -174,6 +188,7 @@ sectors:
         obs: Face Sul
         thecrag_id: null
       - id: pa-arreboltamento
+        uid: "24430f67"
         name: Arreboltamento
         grade: Vsup
         length: "#m"
@@ -185,6 +200,7 @@ sectors:
     clearpage_after: true
 
   - id: bloco-da-fenda-linda
+    uid: "d48cd6cc"
     name: Bloco da Fenda Linda
     accent_color: guide_cyan
     thecrag_id: null
@@ -201,6 +217,7 @@ sectors:
       caption: Via Fenda Linda
     routes:
       - id: pa-fenda-linda
+        uid: "6e466d19"
         name: Fenda Linda
         grade: Vsup
         length: "#m"
@@ -210,6 +227,7 @@ sectors:
         obs: 'Começa com uma saida atlética, e segue a fenda. Parede levemente positiva. Via em móvel com excelentes colocações. \\ \obs Acesso ao topo por escalaminhada à esquerda.'
         thecrag_id: null
       - id: pa-aprendendo-a-voar
+        uid: "9a2028e4"
         name: Aprendendo a voar
         grade: Vsup
         length: "#m"
@@ -219,6 +237,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: pa-urubu-supersonico
+        uid: "1a35bd79"
         name: Urubu supersonico
         grade: Vsup
         length: "#m"
@@ -228,6 +247,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: pa-ja-era-tarde
+        uid: "617139ea"
         name: Já era tarde
         grade: III
         length: "#m"
@@ -242,6 +262,7 @@ sectors:
         caption: B. da Fenda Linda
 
   - id: bloco-da-gameleira
+    uid: "4ca71b2c"
     name: Bloco da Gameleira
     accent_color: guide_green
     thecrag_id: null
@@ -258,6 +279,7 @@ sectors:
       caption: Bloco da Gameleira
     routes:
       - id: pa-purgatorio
+        uid: "a640f097"
         name: Purgatório
         grade: VIIa
         length: 12m
@@ -267,6 +289,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: pa-imunidade-solar
+        uid: "82989469"
         name: Imunidade Solar
         grade: VIIa
         length: 15m
@@ -276,6 +299,7 @@ sectors:
         obs: '\CGObs inacabada'
         thecrag_id: null
       - id: pa-odete
+        uid: "b947c44f"
         name: ODETE
         grade: VI
         length: 12m
@@ -285,6 +309,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: pa-tejucuoca
+        uid: "360b527a"
         name: Tejucuóca
         grade: V
         length: 10m
@@ -294,6 +319,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: pa-cuo-limpinho
+        uid: "6afd7f8f"
         name: Cuó limpinho
         grade: III
         length: 6m
@@ -303,6 +329,7 @@ sectors:
         obs: null
         thecrag_id: null
       - id: pa-gameleira-de-sangue
+        uid: "4dd783b8"
         name: Gameleira de Sangue
         grade: V
         length: 8m
@@ -320,6 +347,7 @@ sectors:
         caption: Blocos da Gameleira, Gruta e o Paredão Majestoso.
 
   - id: bloco-da-gruta
+    uid: "1789b506"
     name: Bloco da Gruta
     accent_color: guide_green
     thecrag_id: null
@@ -338,6 +366,7 @@ sectors:
         caption: Bloco da Gruta
 
   - id: paredao-majestoso
+    uid: "57ba51d3"
     name: Paredão Majestoso
     accent_color: guide_orange
     thecrag_id: null
@@ -352,6 +381,7 @@ sectors:
       potencial para exploração em vias de todas as dificuldades.
     routes:
       - id: pa-mae-natureza
+        uid: "94e6987c"
         name: Mãe Natureza
         grade: "6° VIIb E1"
         length: 70m
@@ -361,6 +391,7 @@ sectors:
         obs: 3 enfiadas. A primeira via de varias enfiadas.
         thecrag_id: null
       - id: pa-o-ataque-da-caranguejeira
+        uid: "0465a007"
         name: O Ataque da Caranguejeira
         grade: "7° VIIb E1"
         length: 60m
@@ -370,6 +401,7 @@ sectors:
         obs: Variante à esquerda da Águia no Ninho.
         thecrag_id: null
       - id: pa-aguia-no-ninho
+        uid: "cad2c525"
         name: Águia no Ninho
         grade: "7° VIIb E1"
         length: 60m

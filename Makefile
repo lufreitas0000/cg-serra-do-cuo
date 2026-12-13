@@ -16,7 +16,7 @@ PYTHON_BIN := $(shell if [ -f ./env/bin/python ]; then echo "./env/bin/python"; 
 
 all: build
 
-.PHONY: all init-dirs generate-tex render-maps geo geo-sat photo-triage build validate check-assets site thecrag-pack test clean
+.PHONY: all init-dirs generate-tex render-maps geo geo-sat photo-triage sector-pins build validate check-assets site thecrag-pack test clean
 
 generate-tex: init-dirs
 	@$(PYTHON_BIN) scripts/generate_tex.py --out $(GEN_DIR)
@@ -32,6 +32,9 @@ geo-sat: init-dirs
 
 photo-triage: init-dirs
 	@$(PYTHON_BIN) scripts/photo_triage.py --host 0.0.0.0 --port 8765
+
+sector-pins: init-dirs
+	@$(PYTHON_BIN) scripts/sector_pins.py --sector $(SECTOR) --out $(BUILD_DIR)/geo/sector_pins
 
 check-assets:
 	@$(PYTHON_BIN) scripts/check_assets.py --build $(BUILD_DIR)

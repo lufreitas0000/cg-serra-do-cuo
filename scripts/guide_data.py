@@ -14,13 +14,15 @@ ROMAN_MAP = {
     "vi": 6, "v": 5, "iv": 4, "iii": 3, "ii": 2, "i": 1,
 }
 SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
+UID_RE = re.compile(r"^[0-9a-f]{8}$")
 
 
 @dataclass(frozen=True)
 class ResolvedRoute:
-    """A route enriched with continuous numbering and official grade tier color."""
+    """A route enriched with immutable UID, continuous numbering, grade color, and geo coords."""
 
     id: str
+    uid: str
     number: int
     zone_id: str
     zone_title: str
@@ -36,6 +38,8 @@ class ResolvedRoute:
     stars: int
     obs: str | None
     thecrag_id: str | None
+    map_pos: tuple[float, float] | None = None
+    gps: tuple[float, float] | None = None
 
 
 def _get_suffix(suf: str) -> float:
@@ -140,6 +144,7 @@ def load_guide(root: Path) -> dict[str, Any]:
     zones: list[dict[str, Any]] = []
     routes: list[ResolvedRoute] = []
     routes_by_id: dict[str, ResolvedRoute] = {}
+    routes_by_uid: dict[str, ResolvedRoute] = {}
     seen_zone_ids: set[str] = set()
     seen_sector_ids: set[str] = set()
     route_counter = 0
@@ -161,6 +166,7 @@ def load_guide(root: Path) -> dict[str, Any]:
             if accent not in valid_colors:
                 raise ValueError(f"Unknown accent_color {accent!r} in sector {sid}")
 
+            sec_bounds = (sector.get("geo") or {}).get("bounds")
             resolved_sector_routes: list[ResolvedRoute] = []
             for r in sector.get("routes") or []:
                 rid = str(r["id"]).strip()
@@ -168,14 +174,36 @@ def load_guide(root: Path) -> dict[str, Any]:
                     raise ValueError(f"Invalid route slug {rid!r} (expected kebab-case)")
                 if rid in routes_by_id:
                     raise ValueError(f"Duplicate route id: {rid}")
+                uid = str(r.get("uid") or "").strip().lower()
+                if not UID_RE.match(uid):
+                    raise ValueError(f"Route {rid} missing/invalid 8-char hex uid: {uid!r}")
+                if uid in routes_by_uid:
+                    raise ValueError(f"Duplicate route uid: {uid}")
                 name = str(r["name"]).strip()
                 grade = str(r["grade"]).strip()
                 if not name or not grade:
                     raise ValueError(f"Route {rid} missing name or grade")
                 route_counter += 1
                 tier_id, tier_hex = resolve_grade_tier(grade, tokens)
+
+                raw_pos = r.get("map_pos")
+                map_pos = (float(raw_pos[0]), float(raw_pos[1])) if raw_pos else None
+                raw_gps = r.get("gps")
+                gps = (float(raw_gps[0]), float(raw_gps[1])) if raw_gps else None
+                # Bidirectional geo projection when sector bounds are calibrated
+                if sec_bounds and map_pos and not gps:
+                    n, w = float(sec_bounds["nw"][0]), float(sec_bounds["nw"][1])
+                    s, e = float(sec_bounds["se"][0]), float(sec_bounds["se"][1])
+                    gps = (round(s + map_pos[1] * (n - s), 7), round(w + map_pos[0] * (e - w), 7))
+                elif sec_bounds and gps and not map_pos:
+                    n, w = float(sec_bounds["nw"][0]), float(sec_bounds["nw"][1])
+                    s, e = float(sec_bounds["se"][0]), float(sec_bounds["se"][1])
+                    if abs(e - w) > 1e-12 and abs(n - s) > 1e-12:
+                        map_pos = (round((gps[1] - w) / (e - w), 4), round((gps[0] - s) / (n - s), 4))
+
                 resolved = ResolvedRoute(
                     id=rid,
+                    uid=uid,
                     number=route_counter,
                     zone_id=zid,
                     zone_title=str(zdata["title"]),
@@ -191,9 +219,12 @@ def load_guide(root: Path) -> dict[str, Any]:
                     stars=int(r.get("stars", 0) or 0),
                     obs=r.get("obs"),
                     thecrag_id=str(r["thecrag_id"]) if r.get("thecrag_id") is not None else None,
+                    map_pos=map_pos,
+                    gps=gps,
                 )
                 routes.append(resolved)
                 routes_by_id[rid] = resolved
+                routes_by_uid[uid] = resolved
                 resolved_sector_routes.append(resolved)
             sector["_resolved_routes"] = resolved_sector_routes
         zones.append(zdata)
@@ -203,4 +234,5 @@ def load_guide(root: Path) -> dict[str, Any]:
         "zones": zones,
         "routes": routes,
         "routes_by_id": routes_by_id,
+        "routes_by_uid": routes_by_uid,
     }

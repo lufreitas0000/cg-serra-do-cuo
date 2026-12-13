@@ -166,6 +166,52 @@ def main() -> None:
     (target / "stats.json").write_text(
         json.dumps(stats, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
+    # Export structured guide_app_data.json for future interactive Google Web App
+    pin_coords_path = build_dir / "maps" / "pin_coords.json"
+    pin_coords = json.loads(pin_coords_path.read_text(encoding="utf-8")) if pin_coords_path.is_file() else {}
+    app_zones = []
+    for z in guide["zones"]:
+        app_sectors = []
+        for s in z.get("sectors") or []:
+            sec_pins = pin_coords.get(s["id"]) or {}
+            app_routes = []
+            for r in s["_resolved_routes"]:
+                uv = list(r.map_pos) if r.map_pos else sec_pins.get(r.uid)
+                app_routes.append({
+                    "uid": r.uid,
+                    "id": r.id,
+                    "number": r.number,
+                    "name": r.name,
+                    "grade": r.grade,
+                    "grade_tier": r.grade_tier,
+                    "grade_hex": r.grade_hex,
+                    "length": r.length,
+                    "protection": r.protection,
+                    "first_ascent": r.first_ascent,
+                    "stars": r.stars,
+                    "obs": r.obs,
+                    "thecrag_id": r.thecrag_id,
+                    "map_pos": uv,
+                    "gps": list(r.gps) if r.gps else None,
+                })
+            app_sectors.append({
+                "id": s["id"],
+                "name": s["name"],
+                "accent_color": s.get("accent_color", "guide_gray"),
+                "geo": s.get("geo"),
+                "map_svg": s.get("map_svg"),
+                "routes": app_routes,
+            })
+        app_zones.append({
+            "id": z["id"],
+            "title": z["title"],
+            "thecrag_url": z.get("thecrag_url"),
+            "sectors": app_sectors,
+        })
+    (target / "guide_app_data.json").write_text(
+        json.dumps({"edition": edition, "zones": app_zones}, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
     (target / ".nojekyll").touch()
     for source in [pdf, build_dir / "edition.json", root / "site/style.css"]:
         shutil.copy2(source, target / source.name)

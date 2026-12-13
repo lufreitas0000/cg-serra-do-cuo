@@ -107,16 +107,17 @@ def _render_sector(sector: dict[str, Any]) -> list[str]:
         lines.extend(route_lines)
         lines.append("\\end{CGSectorRoutes}")
 
-    # Optional vector sector map (Fase 2+)
+    # Optional vector sector map (Fase 2+: native TikZ badges over clean SVG background)
     if sector.get("map_svg"):
-        map_pdf = f"{Path(sector['map_svg']).stem}.pdf"
-        map_layout = sector.get("map_layout", "full_width")
-        map_caption = sector.get("map_caption")
-        lines.append(_render_media_item({
-            "layout": map_layout,
-            "image": map_pdf,
-            "caption": map_caption,
-        }))
+        stem = Path(sector["map_svg"]).stem
+        if sector.get("map_layout", "full_width") == "full_width" and routes:
+            lines.append(f"\\input{{maps/{stem}_tikz.tex}}")
+        else:
+            lines.append(_render_media_item({
+                "layout": sector.get("map_layout", "full_width"),
+                "image": f"{stem}.pdf",
+                "caption": sector.get("map_caption"),
+            }))
 
     for item in sector.get("media") or []:
         lines.append(_render_media_item(item))

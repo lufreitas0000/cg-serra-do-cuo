@@ -33,12 +33,11 @@ def test_pilot_map_and_topo_render_cleanly_with_tikz(tmp_path: Path):
     assert "fill=guide_orange" in tikz
     assert tikz.count("\\node[fill=") == 15
 
-    # Caminho das Árvores TikZ overlay has 5 native badges with yellow, green, gray
+    # Caminho das Árvores TikZ overlay has 5 native badges (4 yellow VI, 1 green Vsup)
     tikz_ca = (tmp_path / "maps" / "caminho_das_arvores_tikz.tex").read_text(encoding="utf-8")
     assert "caminho_das_arvores_bg.pdf" in tikz_ca
-    assert "fill=guide_yellow" in tikz_ca
-    assert "fill=guide_green" in tikz_ca
-    assert "fill=guide_gray" in tikz_ca
+    assert tikz_ca.count("fill=guide_yellow") == 4
+    assert tikz_ca.count("fill=guide_green") == 1
     assert tikz_ca.count("\\node[fill=") == 5
 
     # Exported normalized pin_coords.json has all 15 + 5 routes by immutable uid

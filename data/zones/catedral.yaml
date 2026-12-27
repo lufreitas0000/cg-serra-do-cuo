@@ -364,6 +364,16 @@ sectors:
         stars: 0
         obs: "8b/c?"
         thecrag_id: null
+      - id: ca-fenda-rupestre
+        uid: "3d258090"
+        name: Fenda Rupestre
+        grade: VIIa
+        length: 20m
+        protection: "0+2"
+        first_ascent: Yam e Cauí (15/12/2026)
+        stars: 0
+        obs: Móvel
+        thecrag_id: null
       - id: ca-negativosa
         uid: "d6f19f3f"
         name: Negativosa
@@ -443,16 +453,6 @@ sectors:
         first_ascent: Vini, Lu, Thibor
         stars: 0
         obs: '\CGObs Proteções Pendentes (2+2). Saída na fenda aberta e segue reto e levemente para esquerda com agarras suficientes.'
-        thecrag_id: null
-      - id: ca-fenda-rupestre
-        uid: "3d258090"
-        name: Fenda Rupestre
-        grade: VIIa
-        length: 20m
-        protection: "0+2"
-        first_ascent: Yam e Cauí (15/12/2026)
-        stars: 0
-        obs: Móvel
         thecrag_id: null
     media:
       - layout: overlay
@@ -569,32 +569,32 @@ sectors:
       - id: ca-arritmia
         uid: "e2acabc8"
         name: Arritmia
-        grade: "?"
+        grade: VI
         length: 20m
         protection: "2+2"
         first_ascent: Geraldo, Tomazini e Cauí (18/12/2026)
         stars: 0
-        obs: Mista. Face Norte. Grau a confirmar.
+        obs: Mista. Face Norte.
         thecrag_id: null
       - id: ca-pau-de-velho
         uid: "583164c8"
         name: Pau de Velho
-        grade: "?"
+        grade: VI
         length: 22m
-        protection: "?+2"
+        protection: "0+2"
         first_ascent: Yam e Cauí (16/12/2026)
         stars: 0
-        obs: Face Norte. Grau e proteção a confirmar.
+        obs: Móvel. Face Norte.
         thecrag_id: null
       - id: ca-pressao-baixa
         uid: "ddb92672"
         name: Pressão Baixa
-        grade: "?"
+        grade: VI
         length: 15m
         protection: "1+2"
         first_ascent: Cauí (18/12/2026)
         stars: 0
-        obs: Mista. Face Norte. Grau a confirmar.
+        obs: Mista. Face Norte.
         thecrag_id: null
       - id: ca-mangueira-caida
         uid: "be00401f"

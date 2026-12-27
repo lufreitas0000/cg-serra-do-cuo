@@ -1,0 +1,59 @@
+# Single source of truth for visual tokens shared across
+# cg-engine (LaTeX/TikZ), SVG sector maps, photo-topos, and the static site.
+# Color values mirror infra/engine/src/cg-theme.sty and zone_stats.lua.
+
+brand:
+  primary_hex: "#BE1E2D"
+  text_body_hex: "#2D2D2D"
+  bg_beige_hex: "#EFECE6"
+
+grade_tiers:
+  - id: guide_cyan
+    label: "<= IV"
+    hex: "#00AEEF"
+    min_val: 0.1
+    max_val_exclusive: 5.0
+  - id: guide_green
+    label: "V"
+    hex: "#009640"
+    min_val: 5.0
+    max_val_exclusive: 6.0
+  - id: guide_yellow
+    label: "VI"
+    hex: "#F29400"
+    min_val: 6.0
+    max_val_exclusive: 7.0
+  - id: guide_orange
+    label: "VII"
+    hex: "#F05A28"
+    min_val: 7.0
+    max_val_exclusive: 8.0
+  - id: guide_red
+    label: "VIII"
+    hex: "#BE1E2D"
+    min_val: 8.0
+    max_val_exclusive: 9.0
+  - id: guide_purple
+    label: ">= IX"
+    hex: "#92278F"
+    min_val: 9.0
+    max_val_exclusive: 20.0
+  - id: guide_gray
+    label: "Proj / ?"
+    hex: "#3A3A3C"
+    fallback: true
+
+badge:
+  font_family: "Barlow Condensed"
+  font_weight: "700"
+  text_color: "#FFFFFF"
+  corner_radius_px: 0
+
+map_palette:
+  wall_stroke: "#231F20"
+  trail_main: "#00AEEF"
+  trail_sector: "#6BBF59"
+  boulder_fill: "#9FA4A8"
+  tree_fill: "#A3D39C"
+  erosion_stroke: "#8C4A2F"
+  camera_accent: "#EC008C"

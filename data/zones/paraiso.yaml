@@ -1,0 +1,416 @@
+id: paraiso
+title: PARAÍSO
+subtitle: null
+cover_image: paraiso_cover.jpg
+thecrag_url: https://www.thecrag.com/en/climbing/brazil/area/14373559746
+thecrag_label: "TheCrag: Paraíso"
+intro_columns:
+  left: >-
+    Zona desenvolvida em 2026. Primeiras vias por Brito, Nayana, e Geraldo.
+    A primeira conquista do Paredão foi a via Mãe Natureza, e posteriormente
+    a Águia no Ninho.
+  right: >-
+    A zona é dividida nos setores: Bloco da Macambira, Bloco do Portal,
+    Bloco do Paraíso, Bloco da Fenda Linda, Bloco da Gameleira, Bloco da
+    Gruta e Paredão Majestoso.
+intro_media:
+  - layout: overlay
+    image: paraiso_map_sectors.jpg
+    caption: Visão geral dos setores do Paraíso
+clearpage_after_intro: true
+
+sectors:
+  - id: bloco-da-macambira
+    uid: "447ed619"
+    name: Bloco da Macambira
+    accent_color: guide_red
+    thecrag_id: null
+    geo:
+      bounds:
+        nw: [-5.902444816501766, -37.27465637259104]
+        se: [-5.90253090535024, -37.274512126434715]
+    intro_text: >-
+      O bloco mais ao Sul na trilha de acesso à zona do Paraíso. Setor
+      agradável com sombra o dia toda devido às arvores e ao bloco do Portal.
+    route_image_right:
+      image: paraiso_topo_macambira.png
+      caption: Bloco da Macambira
+    routes:
+      - id: pa-sem-corda-ninguem-escala
+        uid: "cc24a9ca"
+        name: Sem corda Ninguém escala
+        grade: IIIsup
+        length: "#m"
+        protection: ""
+        first_ascent: conquistador(es)?
+        stars: 0
+        obs: Móvel
+        thecrag_id: null
+      - id: pa-esqueci-a-parada
+        uid: "2f2383ac"
+        name: Esqueci a parada
+        grade: IV
+        length: "#m"
+        protection: ""
+        first_ascent: conquistador(es)?
+        stars: 0
+        obs: Mista
+        thecrag_id: null
+    clearpage_after: true
+
+  - id: bloco-do-portal
+    uid: "a1b74d1c"
+    name: Bloco do Portal
+    accent_color: guide_purple
+    thecrag_id: null
+    geo:
+      bounds:
+        nw: [-5.9026087952526325, -37.27452861170515]
+        se: [-5.9028287999959, -37.274277211261264]
+    intro_text: |-
+      Possui acesso principal passando pelo Portal do Paraíso e à esquerda do Bloco do Paraíso. Sendo este acesso desnivelado e com pedras soltas. Acesso alternativo pelo Bloco da Macambira, margeando o bloco do Portal pelo sudoeste. Ainda com potencial de expansão na face sudoeste e na aresta à direita da ``No Cuó dos outros é refresco''.
+
+      Bloco bastante arborizado e com sombra à tarde.
+    route_image_right:
+      image: paraiso_topo_portal_3.png
+      caption: "Brito na via `Treine, seu puto'"
+    routes:
+      - id: pa-o-algoro
+        uid: "a04917fb"
+        name: O Algoro
+        grade: VIIa
+        length: "#m"
+        protection: "?+2"
+        first_ascent: conquistador(es)? (04/2026)
+        stars: 0
+        obs: null
+        thecrag_id: null
+      - id: pa-treine-seu-puto
+        uid: "b9614cf8"
+        name: Treine, seu puto
+        grade: VIsup
+        length: "#m"
+        protection: "?+2"
+        first_ascent: conquistador(es)?
+        stars: 0
+        obs: null
+        thecrag_id: null
+      - id: pa-lucy-in-the-sky
+        uid: "696891a7"
+        name: Lucy in the sky
+        grade: V
+        length: "#m"
+        protection: "?+2"
+        first_ascent: conquistador(es)? (04/2026)
+        stars: 0
+        obs: null
+        thecrag_id: null
+      - id: pa-cuo-na-mao
+        uid: "b616e92d"
+        name: Cuó na mão
+        grade: VIIIa
+        length: 8m
+        protection: "2+2"
+        first_ascent: Pedro, Marcel e Josias (07/2026)
+        stars: 0
+        obs: null
+        thecrag_id: null
+      - id: pa-no-cuo-dos-outros-e-refresco
+        uid: "c41b086c"
+        name: No Cuó dos outros é refresco
+        grade: VIsup
+        length: "#m"
+        protection: "?+2"
+        first_ascent: Brito e Nayana (07/2026)
+        stars: 0
+        obs: null
+        thecrag_id: null
+    media:
+      - layout: full_width
+        image: paraiso_topo_portal.jpg
+        caption: Bloco do Portal
+    clearpage_after: true
+
+  - id: bloco-do-paraiso
+    uid: "47c45e24"
+    name: Bloco do Paraíso
+    accent_color: guide_gray
+    thecrag_id: null
+    geo:
+      bounds:
+        nw: [-5.902794461148719, -37.27448246414097]
+        se: [-5.903027396345596, -37.27430421008429]
+    intro_text: >-
+      Bloco diretamente conectado com o do Portal. Permitindo escalar o dia
+      todo na sombra alternando as faces.
+    route_image_right:
+      image: paraiso_topo_bloco.png
+      caption: Face Oeste - Ninho do Rouxinol e A Fúria
+    routes:
+      - id: pa-ninho-do-rouxinol
+        uid: "add3d9f1"
+        name: Ninho do Rouxinol
+        grade: VI
+        length: "#m"
+        protection: "?+2"
+        first_ascent: conquistador(es)?
+        stars: 0
+        obs: Face Oeste.
+        thecrag_id: null
+      - id: pa-a-furia
+        uid: "d3bc977a"
+        name: A Fúria
+        grade: VI
+        length: "#m"
+        protection: "?+2"
+        first_ascent: Brito e Geraldo
+        stars: 1
+        obs: Via com saida utilizando duas faces. Fúria até a segunda costura e um bom descanso. Segue em fenda de oposição.
+        thecrag_id: null
+      - id: pa-seg-tambem-conquista
+        uid: "3c3f9449"
+        name: Seg também conquista
+        grade: Vsup
+        length: "#m"
+        protection: "?+2"
+        first_ascent: Joel e Ingrid
+        stars: 0
+        obs: Face Norte
+        thecrag_id: null
+      - id: pa-mole-mesmo
+        uid: "f7978861"
+        name: Mole mesmo
+        grade: IIIsup
+        length: "#m"
+        protection: "?+2"
+        first_ascent: conquistador(es)?
+        stars: 0
+        obs: Face Sul
+        thecrag_id: null
+      - id: pa-arreboltamento
+        uid: "24430f67"
+        name: Arreboltamento
+        grade: Vsup
+        length: "#m"
+        protection: "?+2"
+        first_ascent: Tomazini e Gilberto
+        stars: 0
+        obs: Face Sudeste
+        thecrag_id: null
+    clearpage_after: true
+
+  - id: bloco-da-fenda-linda
+    uid: "d48cd6cc"
+    name: Bloco da Fenda Linda
+    accent_color: guide_cyan
+    thecrag_id: null
+    geo:
+      bounds:
+        nw: [-5.903043041246653, -37.274622271246585]
+        se: [-5.903178630342198, -37.27436362810552]
+    intro_text: |-
+      Bloco com sombra no ínicio da manhã, mas sem muita vegetação na face principal. Ao seu redor conta com algumas cavernas ``quase refrigeradas'' que permitem se abrigar do calor. Ainda há possibilidade de expansão em outras faces desse bloco.
+
+      Conectado a esse bloco tem mais dois à Noroeste, estes ainda não explorados. Por meio do topo do bloco da Fenda Linda é possível acessar topo do bloco do meio.
+    route_image_right:
+      image: paraiso_act_fenda.jpg
+      caption: Via Fenda Linda
+    routes:
+      - id: pa-fenda-linda
+        uid: "6e466d19"
+        name: Fenda Linda
+        grade: Vsup
+        length: "#m"
+        protection: "0+2"
+        first_ascent: conquistador(es)?
+        stars: 0
+        obs: 'Começa com uma saida atlética, e segue a fenda. Parede levemente positiva. Via em móvel com excelentes colocações. \\ \obs Acesso ao topo por escalaminhada à esquerda.'
+        thecrag_id: null
+      - id: pa-aprendendo-a-voar
+        uid: "9a2028e4"
+        name: Aprendendo a voar
+        grade: Vsup
+        length: "#m"
+        protection: "?+2"
+        first_ascent: conquistador(es)?
+        stars: 0
+        obs: null
+        thecrag_id: null
+      - id: pa-urubu-supersonico
+        uid: "1a35bd79"
+        name: Urubu supersonico
+        grade: Vsup
+        length: "#m"
+        protection: "?+2"
+        first_ascent: Brito
+        stars: 0
+        obs: null
+        thecrag_id: null
+      - id: pa-ja-era-tarde
+        uid: "617139ea"
+        name: Já era tarde
+        grade: III
+        length: "#m"
+        protection: "3+2"
+        first_ascent: Breno Edon e Tomazini
+        stars: 0
+        obs: null
+        thecrag_id: null
+    media:
+      - layout: full_width
+        image: paraiso_topo_fenda.jpg
+        caption: B. da Fenda Linda
+
+  - id: bloco-da-gameleira
+    uid: "4ca71b2c"
+    name: Bloco da Gameleira
+    accent_color: guide_green
+    thecrag_id: null
+    geo:
+      bounds:
+        nw: [-5.903016966418366, -37.275113343703346]
+        se: [-5.903185583629826, -37.2748879047493]
+    intro_text: |-
+      Acesso principal ao bloco a partir do bloco da Fenda Linda, seguindo à direita até encontrar à Gameleira. Acesso passando pelos blocos à direita e contornando o bloco.
+
+      Acesso alternativo sem necessidade de passar por todos os setores do Paraíso.
+    route_image_right:
+      image: paraiso_topo_gameleira.jpg
+      caption: Bloco da Gameleira
+    routes:
+      - id: pa-purgatorio
+        uid: "a640f097"
+        name: Purgatório
+        grade: VIIa
+        length: 12m
+        protection: "3+2"
+        first_ascent: Gilberto e Tomazini (08/08/2026)
+        stars: 0
+        obs: null
+        thecrag_id: null
+      - id: pa-imunidade-solar
+        uid: "82989469"
+        name: Imunidade Solar
+        grade: VIIa
+        length: 15m
+        protection: "3+2"
+        first_ascent: Gilberto e Tomazini (09/08/2026)
+        stars: 0
+        obs: '\CGObs inacabada'
+        thecrag_id: null
+      - id: pa-odete
+        uid: "b947c44f"
+        name: ODETE
+        grade: VI
+        length: 12m
+        protection: "5+2"
+        first_ascent: Joel e Ingrid (09/08/2026)
+        stars: 0
+        obs: null
+        thecrag_id: null
+      - id: pa-tejucuoca
+        uid: "360b527a"
+        name: Tejucuóca
+        grade: V
+        length: 10m
+        protection: "3+2"
+        first_ascent: Gilberto e Tomazini (08/08/2026)
+        stars: 0
+        obs: null
+        thecrag_id: null
+      - id: pa-cuo-limpinho
+        uid: "6afd7f8f"
+        name: Cuó limpinho
+        grade: III
+        length: 6m
+        protection: "1+2"
+        first_ascent: Gilberto e Tomazini (08/08/2026)
+        stars: 0
+        obs: null
+        thecrag_id: null
+      - id: pa-gameleira-de-sangue
+        uid: "4dd783b8"
+        name: Gameleira de Sangue
+        grade: V
+        length: 8m
+        protection: "2+2"
+        first_ascent: Geraldo Filho e Yam Lima (26/08/2026)
+        stars: 0
+        obs: '\CGObs confirmar ordem das vias.'
+        thecrag_id: null
+    media:
+      - layout: overlay
+        image: paraiso_map_gameleira.jpg
+        caption: Bloco da Gameleira
+      - layout: overlay
+        image: paraiso_map_gruta.jpg
+        caption: Blocos da Gameleira, Gruta e o Paredão Majestoso.
+
+  - id: bloco-da-gruta
+    uid: "1789b506"
+    name: Bloco da Gruta
+    accent_color: guide_green
+    thecrag_id: null
+    geo:
+      bounds:
+        nw: [-5.903425471949871, -37.27511334370358]
+        se: [-5.903583659115605, -37.27485120538493]
+    intro_text: >-
+      Bloco ainda sem vias abertas. O maior e mais alto bloco da zona do
+      Paraíso. Tem três faces, uma face com negativo com abaulados, um face
+      de rampão positivo e uma com uma gruta.
+    routes: []
+    media:
+      - layout: overlay
+        image: paraiso_cover_gruta.jpg
+        caption: Bloco da Gruta
+
+  - id: paredao-majestoso
+    uid: "57ba51d3"
+    name: Paredão Majestoso
+    accent_color: guide_orange
+    thecrag_id: null
+    geo:
+      bounds:
+        nw: [-5.90353120205538, -37.27565508439781]
+        se: [-5.904044231059919, -37.27507929545813]
+    intro_text: >-
+      Paredão imponente, com ganho de altitude de até 150 metros até a base
+      e extensão de mais de 100m na sua parte mais alta. Parede
+      característica vertical e de fendas horizontais. Ainda guarda grande
+      potencial para exploração em vias de todas as dificuldades.
+    routes:
+      - id: pa-mae-natureza
+        uid: "94e6987c"
+        name: Mãe Natureza
+        grade: "6° VIIb E1"
+        length: 70m
+        protection: "14+2"
+        first_ascent: Brito e Geraldo
+        stars: 0
+        obs: 3 enfiadas. A primeira via de varias enfiadas.
+        thecrag_id: null
+      - id: pa-o-ataque-da-caranguejeira
+        uid: "0465a007"
+        name: O Ataque da Caranguejeira
+        grade: "7° VIIb E1"
+        length: 60m
+        protection: "14+2"
+        first_ascent: Brito e Will
+        stars: 0
+        obs: Variante à esquerda da Águia no Ninho.
+        thecrag_id: null
+      - id: pa-aguia-no-ninho
+        uid: "cad2c525"
+        name: Águia no Ninho
+        grade: "7° VIIb E1"
+        length: 60m
+        protection: "14+2"
+        first_ascent: Brito e Will
+        stars: 0
+        obs: '2 enfiadas. \obs Sem repetição.'
+        thecrag_id: null
+    media:
+      - layout: full_width
+        image: paraiso_topo_majestoso.jpg
+        caption: Paredão Majestoso

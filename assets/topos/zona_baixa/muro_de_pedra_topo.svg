@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 705 1080" width="705" height="1080">
+  <!-- Full uncropped photo (native aspect ratio 1749x2481 -> 705x1000) -->
+  <rect width="705" height="1080" fill="#FFFFFF"/>
+  <image href="zona_baixa_topo_muro.jpg" x="0" y="0" width="705" height="1000" preserveAspectRatio="xMidYMid meet"/>
+
+  <!-- Sample dynamic badges (editable in Affinity) -->
+  <g id="topo_badges" font-family="Barlow Condensed, sans-serif" font-weight="700" font-size="16" text-anchor="middle" dominant-baseline="central">
+    <g id="badge__zb-muro-de-berlim" transform="translate(88, 955)"><rect x="-15" y="-14" width="30" height="28" fill="#888"/><text x="0" y="1" fill="#FFF">?</text></g>
+    <g id="badge__zb-o-cigano" transform="translate(315, 955)"><rect x="-15" y="-14" width="30" height="28" fill="#888"/><text x="0" y="1" fill="#FFF">?</text></g>
+    <g id="badge__zb-falcao-acaua" transform="translate(382, 955)"><rect x="-15" y="-14" width="30" height="28" fill="#888"/><text x="0" y="1" fill="#FFF">?</text></g>
+    <g id="badge__zb-jararaca" transform="translate(448, 955)"><rect x="-15" y="-14" width="30" height="28" fill="#888"/><text x="0" y="1" fill="#FFF">?</text></g>
+    <g id="badge__zb-alemanha-ocidental" transform="translate(612, 955)"><rect x="-15" y="-14" width="30" height="28" fill="#888"/><text x="0" y="1" fill="#FFF">?</text></g>
+  </g>
+
+  <!-- Automatic legend strip synced with data/zones/zona_baixa.yaml -->
+  <rect x="0" y="1000" width="705" height="80" fill="#231F20"/>
+  <g font-family="Barlow Condensed, sans-serif" font-size="15" fill="#FFFFFF">
+    <text x="16" y="1032">[[num:zb-muro-de-berlim]]. [[name:zb-muro-de-berlim]] ([[grade:zb-muro-de-berlim]])  ·  [[num:zb-o-cigano]]. [[name:zb-o-cigano]] ([[grade:zb-o-cigano]])  ·  [[num:zb-falcao-acaua]]. [[name:zb-falcao-acaua]] ([[grade:zb-falcao-acaua]])</text>
+    <text x="16" y="1058">[[num:zb-jararaca]]. [[name:zb-jararaca]] ([[grade:zb-jararaca]])  ·  [[num:zb-alemanha-ocidental]]. [[name:zb-alemanha-ocidental]] ([[grade:zb-alemanha-ocidental]])  ·  Overlay SVG sem crop</text>
+  </g>
+</svg>

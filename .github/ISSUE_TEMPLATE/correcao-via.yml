@@ -1,0 +1,36 @@
+name: "Correção de via ou setor"
+description: "Atualizar grau, comprimento, chapas, conquistadores ou observações de uma via existente."
+title: "[Correção] "
+labels: ["correcao"]
+body:
+  - type: dropdown
+    id: zona
+    attributes:
+      label: Zona
+      options:
+        - Zona Baixa
+        - Paraíso
+        - Falésias
+        - Catedral
+        - Talhado dos Americanos
+    validations:
+      required: true
+  - type: input
+    id: via
+    attributes:
+      label: Nome da via (ou setor)
+      placeholder: "Ex.: Potiguar (Bloco Muro de Pedra)"
+    validations:
+      required: true
+  - type: textarea
+    id: alteracoes
+    attributes:
+      label: O que precisa mudar?
+      placeholder: "Ex.: Grau confirmado como VIIc; 6+2 chapas; comprimento 16m."
+    validations:
+      required: true
+  - type: input
+    id: fonte
+    attributes:
+      label: Fonte / referência (TheCrag, repetição em campo, conquistador)
+      placeholder: "Ex.: Link do TheCrag ou relato em campo"

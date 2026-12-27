@@ -1,0 +1,17 @@
+# Landmarks and area bounding boxes calibrated from satellite GPS (NW -> SE).
+landmarks:
+  - id: estacionamento
+    name: Estacionamento (Paraíso / Catedral / Zona Baixa)
+    kind: parking
+    bounds:
+      nw: [-5.8996921904460855, -37.2742230266671]
+      se: [-5.900066499701534, -37.273855007538586]
+    point: [-5.9000397950580785, -37.274129397124156]
+
+  - id: catedral-zona-alta
+    name: Catedral — Zona Alta (área geral)
+    kind: subarea
+    zone: catedral
+    bounds:
+      nw: [-5.9034596403244235, -37.271408409335365]
+      se: [-5.904051076425678, -37.26980807730659]

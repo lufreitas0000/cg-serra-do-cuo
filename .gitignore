@@ -9,6 +9,8 @@ env/
 .dvc/config.local
 /fig
 *.cgstats
+__pycache__/
+.pytest_cache/
 build/
 env/
 .dvc/config.local

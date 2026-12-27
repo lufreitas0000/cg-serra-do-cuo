@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Guia de escalada da Serra do Cuó, Campo Grande/RN. PDF, vias da edição e links da comunidade.">
+  <meta name="description" content="Guia de escalada da Serra do Cuó, Campo Grande/RN. PDF, vias da edição, galeria de fotos e links da comunidade.">
   <title>Serra do Cuó · Guia de escalada</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -21,6 +21,7 @@
     <div><strong>{{ROUTES}}</strong><span>vias no guia</span></div>
     <div><strong>{{SECTORS}}</strong><span>setores com vias</span></div>
     <div><strong>{{ZONES}}</strong><span>zonas com vias</span></div>
+    <div><strong>{{PHOTOS}}</strong><span>fotos e mapas</span></div>
   </section>
 
   <section class="community">
@@ -38,11 +39,57 @@
     <p class="note">Este catálogo e os números acima correspondem ao PDF. Consulte o TheCrag para contribuições posteriores.</p>
     {{CATALOGUE}}
   </details>
+
+  <details class="gallery-section" open>
+    <summary>Galeria de fotos e mapas ({{PHOTOS}})</summary>
+    <div class="gallery-controls" aria-label="Filtros da galeria">
+      <label>Zona:
+        <select id="filter-zone">
+          <option value="all">Todas</option>
+          <option value="global">Geral</option>
+          <option value="zona_baixa">Zona Baixa</option>
+          <option value="paraiso">Paraíso</option>
+          <option value="falesias">Falésias</option>
+          <option value="catedral">Catedral</option>
+          <option value="talhado_dos_americanos">Talhado dos Americanos</option>
+        </select>
+      </label>
+      <label>Tipo:
+        <select id="filter-kind">
+          <option value="all">Todos</option>
+          <option value="map_vector">Mapa / Topo SVG</option>
+          <option value="topo_base">Topo</option>
+          <option value="map_raster">Mapa</option>
+          <option value="action">Ação</option>
+          <option value="cover">Capa / Vista</option>
+        </select>
+      </label>
+    </div>
+    <div class="gallery-grid" id="gallery-grid">
+      {{GALLERY}}
+    </div>
+  </details>
+
   <footer>
     <p>Zona Baixa · Paraíso · Catedral · Talhado dos Americanos</p>
     <a href="{{SOURCE_URL}}">Contribuir com o guia</a>
     <span aria-hidden="true"> · </span><a href="edition.json">Dados da edição</a>
   </footer>
 </main>
+<script>
+(function(){
+  var fz = document.getElementById('filter-zone');
+  var fk = document.getElementById('filter-kind');
+  var cards = document.querySelectorAll('#gallery-grid .gcard');
+  function apply(){
+    var z = fz.value, k = fk.value;
+    cards.forEach(function(c){
+      var ok = (z === 'all' || c.dataset.zone === z) && (k === 'all' || c.dataset.kind === k);
+      c.hidden = !ok;
+    });
+  }
+  if(fz && fk){ fz.addEventListener('change', apply); fk.addEventListener('change', apply); }
+})();
+</script>
 </body>
 </html>

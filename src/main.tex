@@ -1,6 +1,7 @@
 \documentclass[11pt]{article}
 \usepackage{climbingguide}
 \input{edition.tex}
+\input{generated/credits.tex}
 
 \begin{document}
 \CGSetHeaderLeft{Serra do Cuó}
@@ -11,7 +12,7 @@
     Guia de Escalada da Serra do Cuó\\
     %Autores: N/A\\
     %Revisão: N/A
-    Fotos: Acervo Brito, CuóRockTrip2026, Thibor, Lu. \\
+    Fotos: \GuidePhotoCredits. \\
     Editor: Lu Freitas\\
     Edição: \GuideEdition\ (fonte: \GuideSourceDate) \\
     Número de Vias: \CGTotalRoutes \\
@@ -29,20 +30,8 @@
 
 \input{frontmatter.tex}
 
-% --- Zone Ingestion ---
-\input{zones/zona_baixa.tex}
-\input{zones/paraiso.tex}
-
-\CGZoneHeader{falesias_cover.jpg}{FALESIAS}
-\CGDoubleTextSection{}{
-Zona alta com parede contínua entre o paredão Majestoso do Paraiso e os pilares da Catedral. Possue acesso por trilha seguindo reto à Norte na bifurcação do bloco do Machado na trilha para a Catedral. Também possue acesso Norte, mas a trilha não está bem demarcada. Em periodos de chuva, existe um corrego e queda d'agua que cruza essa parede.
-}{}{\CGObs Ainda não existe trilha demarcada conectando essa zona com a Catedral, existe um barranco devido ao corrego.
-
-Zona ainda inexplorada. Zona sem nome.}
-
-
-\input{zones/catedral.tex}
-\input{zones/talhado_dos_americanos.tex}
+% --- Zone Ingestion (auto-generated from data/zones/*.yaml) ---
+\input{generated/zones_input.tex}
 
 % --- Deferred Index Rendering ---
 

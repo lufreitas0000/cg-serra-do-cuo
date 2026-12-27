@@ -11,48 +11,50 @@
 
   <!-- Trees & vegetation around North / Northwest / East base -->
   <g id="vegetation" fill="#A3D39C" opacity="0.85">
-    <circle cx="152" cy="112" r="20"/>
-    <circle cx="174" cy="96" r="15"/>
-    <circle cx="315" cy="78" r="18"/>
-    <circle cx="445" cy="118" r="22"/>
-    <circle cx="468" cy="138" r="16"/>
-    <circle cx="462" cy="235" r="20"/>
-    <circle cx="118" cy="245" r="18"/>
+    <circle cx="142" cy="108" r="20"/>
+    <circle cx="164" cy="92" r="15"/>
+    <circle cx="318" cy="72" r="18"/>
+    <circle cx="458" cy="116" r="22"/>
+    <circle cx="480" cy="138" r="16"/>
+    <circle cx="468" cy="240" r="20"/>
+    <circle cx="112" cy="242" r="18"/>
   </g>
 
   <!-- Approach trails -->
   <g id="trails" fill="none" stroke-linecap="round">
     <!-- Blue main approach trail arriving from NW (Bat Caverna / Face Leste) -->
-    <path d="M 88,62 C 122,92 152,118 192,134 C 218,144 242,146 266,144"
+    <path d="M 88,62 C 122,94 152,120 194,134 C 216,142 238,144 260,142"
           stroke="#00AEEF" stroke-width="3" stroke-dasharray="10,8"/>
     <!-- Green base trail hugging North and West climbable faces -->
-    <path d="M 412,170 C 392,132 342,116 286,128 C 238,140 202,176 184,224 C 170,262 174,302 198,328"
+    <path d="M 426,158 C 406,126 358,118 290,124 C 234,130 196,146 184,186 C 176,228 178,284 186,336"
           stroke="#6BBF59" stroke-width="2" stroke-dasharray="6,6"/>
   </g>
 
-  <!-- Southern connection: easternmost pillar of Paredão da Catedral -->
-  <g id="catedral_pillar">
-    <path d="M 192,316 L 146,422 L 424,422 L 388,308 Z"
-          fill="#E8E4DA" stroke="#7A7A7A" stroke-width="2" stroke-dasharray="7,5"/>
-    <text x="288" y="378" text-anchor="middle" font-family="Barlow Condensed, sans-serif" font-size="14" font-weight="700" fill="#5A5A5A">PAREDÃO DA CATEDRAL</text>
-    <text x="288" y="396" text-anchor="middle" font-family="Barlow Condensed, sans-serif" font-size="11" fill="#7A7A7A">Pilar Leste (conexão ao Sul)</text>
+  <!-- Southern connection: continuous cliff band (Paredão da Catedral extending East-West beyond frame) -->
+  <g id="catedral_wall_band">
+    <path d="M 0,340 C 145,326 455,328 600,342 L 600,440 L 0,440 Z"
+          fill="#E8E4DA" stroke="none"/>
+    <path d="M 0,340 C 145,326 455,328 600,342"
+          fill="none" stroke="#7A7A7A" stroke-width="2.5" stroke-dasharray="8,6"/>
+    <text x="300" y="384" text-anchor="middle" font-family="Barlow Condensed, sans-serif" font-size="15" font-weight="700" fill="#5A5A5A">PAREDÃO DA CATEDRAL</text>
+    <text x="300" y="402" text-anchor="middle" font-family="Barlow Condensed, sans-serif" font-size="11" fill="#7A7A7A">Paredão contínuo — conexão ao Sul pelo Pilar Leste</text>
   </g>
 
-  <!-- Main sector contour (NE-SW elongated block from satellite, North-up) -->
+  <!-- Main sector contour (more rectangular NE-SW/N-S block matching satellite, clear NW aresta, North-up) -->
   <path id="wall_contour"
-        d="M 224,296 C 204,264 206,212 246,174 C 288,136 352,130 388,162 C 414,186 408,236 378,274 C 350,308 264,332 224,296 Z"
+        d="M 218,144 L 386,138 C 402,138 410,148 410,164 L 414,316 C 414,328 404,336 390,336 L 222,336 C 206,336 198,326 198,312 L 200,162 C 200,150 208,144 218,144 Z"
         fill="#F6F5F1" stroke="#231F20" stroke-width="5" stroke-linejoin="round"/>
 
   <!-- Subtle rock crest highlight (light West/top ridge seen on satellite) -->
   <path id="wall_ridge_highlight"
-        d="M 244,274 C 232,248 242,208 278,180 C 312,156 356,158 372,182"
-        fill="none" stroke="#D5D0C3" stroke-width="3" stroke-linecap="round"/>
+        d="M 224,296 L 224,174 C 224,166 232,162 242,162 L 368,158"
+        fill="none" stroke="#D5D0C3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 
   <!-- Labels (above contours) -->
   <g id="labels" font-family="Barlow Condensed, sans-serif" font-size="13" fill="#4A4A4A">
-    <text x="306" y="226" text-anchor="middle" font-size="17" font-weight="700" fill="#231F20">CAMINHO</text>
-    <text x="306" y="244" text-anchor="middle" font-size="17" font-weight="700" fill="#231F20">DAS ÁRVORES</text>
-    <text x="318" y="108" text-anchor="middle" font-size="11" fill="#6A6A6A">FACE NORTE</text>
+    <text x="306" y="232" text-anchor="middle" font-size="18" font-weight="700" fill="#231F20">CAMINHO</text>
+    <text x="306" y="252" text-anchor="middle" font-size="18" font-weight="700" fill="#231F20">DAS ÁRVORES</text>
+    <text x="312" y="106" text-anchor="middle" font-size="11" fill="#6A6A6A">FACE NORTE</text>
     <text x="150" y="280" text-anchor="middle" font-size="11" fill="#6A6A6A">FACE</text>
     <text x="150" y="292" text-anchor="middle" font-size="11" fill="#6A6A6A">OESTE</text>
     <!-- Vector arrow pointing NW toward Bat Caverna / Face Leste -->
@@ -65,11 +67,11 @@
   <!-- Dynamic route pins (immutable 8-char UIDs, counter-clockwise: 3 North + 2 West) -->
   <g id="route_pins" font-family="monospace" font-size="6.5" text-anchor="middle" dominant-baseline="central">
     <!-- North face (East -> West): Arritmia, Pau de Velho, Pressão Baixa -->
-    <g id="pin__e2acabc8__ca-arritmia" transform="translate(382, 146)"><rect x="-15" y="-11" width="30" height="22" fill="#888888"/><text x="0" y="0.5" fill="#FFFFFF">e2acabc8</text></g>
-    <g id="pin__583164c8__ca-pau-de-velho" transform="translate(328, 128)"><rect x="-15" y="-11" width="30" height="22" fill="#888888"/><text x="0" y="0.5" fill="#FFFFFF">583164c8</text></g>
-    <g id="pin__ddb92672__ca-pressao-baixa" transform="translate(268, 144)"><rect x="-15" y="-11" width="30" height="22" fill="#888888"/><text x="0" y="0.5" fill="#FFFFFF">ddb92672</text></g>
-    <!-- West face (North -> South): Mangueira Caída, Ferramenta do Zíper -->
-    <g id="pin__be00401f__ca-mangueira-caida" transform="translate(206, 206)"><rect x="-15" y="-11" width="30" height="22" fill="#888888"/><text x="0" y="0.5" fill="#FFFFFF">be00401f</text></g>
-    <g id="pin__2fdcc9b8__ca-ferramenta-do-ziper" transform="translate(198, 272)"><rect x="-15" y="-11" width="30" height="22" fill="#888888"/><text x="0" y="0.5" fill="#FFFFFF">2fdcc9b8</text></g>
+    <g id="pin__e2acabc8__ca-arritmia" transform="translate(384, 134)"><rect x="-15" y="-11" width="30" height="22" fill="#888888"/><text x="0" y="0.5" fill="#FFFFFF">e2acabc8</text></g>
+    <g id="pin__583164c8__ca-pau-de-velho" transform="translate(324, 136)"><rect x="-15" y="-11" width="30" height="22" fill="#888888"/><text x="0" y="0.5" fill="#FFFFFF">583164c8</text></g>
+    <g id="pin__ddb92672__ca-pressao-baixa" transform="translate(262, 140)"><rect x="-15" y="-11" width="30" height="22" fill="#888888"/><text x="0" y="0.5" fill="#FFFFFF">ddb92672</text></g>
+    <!-- West face (North -> South): Mangueira Caída close to NW aresta, Ferramenta do Zíper further South -->
+    <g id="pin__be00401f__ca-mangueira-caida" transform="translate(198, 174)"><rect x="-15" y="-11" width="30" height="22" fill="#888888"/><text x="0" y="0.5" fill="#FFFFFF">be00401f</text></g>
+    <g id="pin__2fdcc9b8__ca-ferramenta-do-ziper" transform="translate(198, 268)"><rect x="-15" y="-11" width="30" height="22" fill="#888888"/><text x="0" y="0.5" fill="#FFFFFF">2fdcc9b8</text></g>
   </g>
 </svg>

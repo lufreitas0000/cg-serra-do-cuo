@@ -17,7 +17,7 @@ import guide_data
 def test_load_guide_has_unique_slugs_and_valid_routes():
     guide = guide_data.load_guide(ROOT)
     assert len(guide["zones"]) == 5
-    assert len(guide["routes"]) == 101
+    assert len(guide["routes"]) == 107
     numbers = [r.number for r in guide["routes"]]
     assert numbers == list(range(1, len(guide["routes"]) + 1))
 
@@ -57,10 +57,13 @@ def test_grade_tier_classification(grade: str, expected_tier: str):
 
 def test_generate_tex_writes_all_zones_and_escapes_hashes(tmp_path: Path):
     count = generate_tex.generate_all(ROOT, tmp_path)
-    assert count == 101
+    assert count == 107
     zb = (tmp_path / "zones" / "zona_baixa.tex").read_text(encoding="utf-8")
     assert r"\CGRoute{Muro de Berlim}{IV}{15m}{?+2}{Brito, Geraldo}" in zb
     assert r"\CGRoute{Alemanha Oriental}{IVsup}{\#m}{?+2}{Brito, Geraldo}" in zb
+    cat = (tmp_path / "zones" / "catedral.tex").read_text(encoding="utf-8")
+    assert r"\CGRoute{Fenda Rupestre}{VIIa}{20m}{0+2}{Yam e Cauí (15/12/2026)}[Móvel]" in cat
+    assert r"\CGRoute{Mangueira Caída}{VI}{15m}{6+2}{Lu, Anuska, Cauí (18/12/2026)}[Face Oeste.]" in cat
     assert (tmp_path / "zones_input.tex").is_file()
     assert (tmp_path / "credits.tex").is_file()
 

@@ -16,13 +16,15 @@ import sector_pins
 
 def test_pilot_map_and_topo_render_cleanly_with_tikz(tmp_path: Path):
     report = render_maps.render_all_maps(ROOT, tmp_path)
-    assert len(report["rendered"]) == 2
+    assert len(report["rendered"]) == 3
     assert report["orphan_anchors"] == []
     assert report["missing_pins"] == []
     assert (tmp_path / "maps" / "bloco_muro_de_pedra.pdf").stat().st_size > 500
     assert (tmp_path / "maps" / "bloco_muro_de_pedra_bg.pdf").stat().st_size > 500
     assert (tmp_path / "maps_png" / "bloco_muro_de_pedra.png").stat().st_size > 500
     assert (tmp_path / "maps" / "muro_de_pedra_topo.pdf").stat().st_size > 1000
+    assert (tmp_path / "maps" / "caminho_das_arvores.pdf").stat().st_size > 500
+    assert (tmp_path / "maps" / "caminho_das_arvores_bg.pdf").stat().st_size > 500
 
     # Native TikZ overlay exists and uses cg-engine grade colors + all 15 badges
     tikz = (tmp_path / "maps" / "bloco_muro_de_pedra_tikz.tex").read_text(encoding="utf-8")
@@ -31,9 +33,18 @@ def test_pilot_map_and_topo_render_cleanly_with_tikz(tmp_path: Path):
     assert "fill=guide_orange" in tikz
     assert tikz.count("\\node[fill=") == 15
 
-    # Exported normalized pin_coords.json has all 15 routes by immutable uid
+    # Caminho das Árvores TikZ overlay has 5 native badges with yellow, green, gray
+    tikz_ca = (tmp_path / "maps" / "caminho_das_arvores_tikz.tex").read_text(encoding="utf-8")
+    assert "caminho_das_arvores_bg.pdf" in tikz_ca
+    assert "fill=guide_yellow" in tikz_ca
+    assert "fill=guide_green" in tikz_ca
+    assert "fill=guide_gray" in tikz_ca
+    assert tikz_ca.count("\\node[fill=") == 5
+
+    # Exported normalized pin_coords.json has all 15 + 5 routes by immutable uid
     coords = json.loads((tmp_path / "maps" / "pin_coords.json").read_text(encoding="utf-8"))
     assert len(coords["bloco-muro-de-pedra"]) == 15
+    assert len(coords["caminho-das-arvores"]) == 5
 
     # Verify injected numbers and colors inside resolved SVG
     svg_text = (tmp_path / "maps_svg" / "bloco_muro_de_pedra.svg").read_text(encoding="utf-8")

@@ -444,6 +444,16 @@ sectors:
         stars: 0
         obs: '\CGObs Proteções Pendentes (2+2). Saída na fenda aberta e segue reto e levemente para esquerda com agarras suficientes.'
         thecrag_id: null
+      - id: ca-fenda-rupestre
+        uid: "3d258090"
+        name: Fenda Rupestre
+        grade: VIIa
+        length: 20m
+        protection: "0+2"
+        first_ascent: Yam e Cauí (15/12/2026)
+        stars: 0
+        obs: Móvel
+        thecrag_id: null
     media:
       - layout: overlay
         image: catedral_cover_rupestre.jpeg
@@ -538,4 +548,72 @@ sectors:
       - layout: overlay
         image: catedral_map_vale.jpg
         caption: Catedral - Vale Perdido.
+    clearpage_after: true
+
+  - id: caminho-das-arvores
+    uid: "66cb039a"
+    name: Caminho das Árvores
+    accent_color: guide_green
+    thecrag_id: null
+    map_svg: assets/maps/catedral/caminho_das_arvores.svg
+    map_layout: full_width
+    map_caption: Planta esquemática do setor Caminho das Árvores (alinhada ao Norte; conectado ao Sul ao pilar Leste da Catedral).
+    geo:
+      center: [-5.90332043854666, -37.27010562890552]
+      bounds:
+        nw: [-5.903200, -37.270220]
+        se: [-5.903440, -37.269990]
+    intro_text: >-
+      Setor aberto em dezembro de 2026 no bloco conectado ao Sul ao pilar mais a Leste do paredão da Catedral, com acesso pela trilha a partir da Bat Caverna / Face Leste. Três vias na face Norte e duas na face Oeste (ordem anti-horária).
+    routes:
+      - id: ca-arritmia
+        uid: "e2acabc8"
+        name: Arritmia
+        grade: "?"
+        length: 20m
+        protection: "2+2"
+        first_ascent: Geraldo, Tomazini e Cauí (18/12/2026)
+        stars: 0
+        obs: Mista. Face Norte. Grau a confirmar.
+        thecrag_id: null
+      - id: ca-pau-de-velho
+        uid: "583164c8"
+        name: Pau de Velho
+        grade: "?"
+        length: 22m
+        protection: "?+2"
+        first_ascent: Yam e Cauí (16/12/2026)
+        stars: 0
+        obs: Face Norte. Grau e proteção a confirmar.
+        thecrag_id: null
+      - id: ca-pressao-baixa
+        uid: "ddb92672"
+        name: Pressão Baixa
+        grade: "?"
+        length: 15m
+        protection: "1+2"
+        first_ascent: Cauí (18/12/2026)
+        stars: 0
+        obs: Mista. Face Norte. Grau a confirmar.
+        thecrag_id: null
+      - id: ca-mangueira-caida
+        uid: "be00401f"
+        name: Mangueira Caída
+        grade: VI
+        length: 15m
+        protection: "6+2"
+        first_ascent: Lu, Anuska, Cauí (18/12/2026)
+        stars: 0
+        obs: Face Oeste.
+        thecrag_id: null
+      - id: ca-ferramenta-do-ziper
+        uid: "2fdcc9b8"
+        name: Ferramenta do Zíper
+        grade: Vsup
+        length: 15m
+        protection: "4+2"
+        first_ascent: Tomazini, Geraldo (18/12/2026)
+        stars: 0
+        obs: Face Oeste.
+        thecrag_id: null
     clearpage_after: true
